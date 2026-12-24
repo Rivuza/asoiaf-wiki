@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" role="img" aria-label="Crest of House Tully">
+<title>Crest of House Tully</title><defs>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f4e79"/><stop offset="1" stop-color="#173b5c"/></linearGradient>
+<radialGradient id="s" cx="0.32" cy="0.18" r="0.75"><stop offset="0" stop-color="#ffffff" stop-opacity="0.26"/><stop offset="0.55" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+</defs>
+<path d="M100 8 C128 21 158 27 188 30 L188 114 C188 164 152 202 100 230 C48 202 12 164 12 114 L12 30 C42 27 72 21 100 8 Z" fill="url(#f)"/>
+<path d="M100 8 C128 21 158 27 188 30 L188 114 C188 164 152 202 100 230 C48 202 12 164 12 114 L12 30 C42 27 72 21 100 8 Z" fill="url(#s)"/>
+<g style="color:#c0392b" transform="translate(51.00 57.00) scale(4.0833)"><path fill="currentColor" d="m12 20l.76-3c-3.26-.21-6.17-1.6-7.01-3.42c-.09.48-.22.92-.42 1.25C4.67 16 3.33 16 2 16c1.1 0 1.5-1.57 1.5-3.5S3.1 9 2 9c1.33 0 2.67 0 3.33 1.17c.2.33.33.77.42 1.25c.65-1.42 2.57-2.57 4.91-3.1L9 5c2 0 4 0 5.33.67c1.13.56 1.78 1.6 2.36 2.71c2.92.7 5.31 2.28 5.31 4.12c0 1.88-2.5 3.5-5.5 4.16c-.83 1.1-1.64 2.12-2.33 2.67c-.84.67-1.5.67-2.17.67m5-9a1 1 0 0 0-1 1a1 1 0 0 0 1 1a1 1 0 0 0 1-1a1 1 0 0 0-1-1"/></g>
+<path d="M100 22 C124 33 150 38 174 41 L174 114 C174 155 143 189 100 213 C57 189 26 155 26 114 L26 41 C50 38 76 33 100 22 Z" fill="none" stroke="#ffffff" stroke-opacity="0.34" stroke-width="1.6"/>
+<path d="M100 8 C128 21 158 27 188 30 L188 114 C188 164 152 202 100 230 C48 202 12 164 12 114 L12 30 C42 27 72 21 100 8 Z" fill="none" stroke="#c0392b" stroke-width="7" stroke-linejoin="round"/>
+<path d="M100 8 C128 21 158 27 188 30 L188 114 C188 164 152 202 100 230 C48 202 12 164 12 114 L12 30 C42 27 72 21 100 8 Z" fill="none" stroke="#000000" stroke-opacity="0.35" stroke-width="1.4" stroke-linejoin="round"/>
+</svg>

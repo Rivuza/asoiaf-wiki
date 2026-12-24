@@ -1,0 +1,2121 @@
+{
+ "1": [
+  {
+   "line": 6,
+   "pov": "Prologue",
+   "title": "Prologue",
+   "num": 0,
+   "numLabel": "P",
+   "words": 3837
+  },
+  {
+   "line": 132,
+   "pov": "Bran",
+   "title": "Bran",
+   "num": 1,
+   "numLabel": "1",
+   "words": 3044
+  },
+  {
+   "line": 238,
+   "pov": "Catelyn",
+   "title": "Catelyn",
+   "num": 2,
+   "numLabel": "2",
+   "words": 2075
+  },
+  {
+   "line": 294,
+   "pov": "Daenerys",
+   "title": "Daenerys",
+   "num": 3,
+   "numLabel": "3",
+   "words": 4176
+  },
+  {
+   "line": 381,
+   "pov": "Eddard",
+   "title": "Eddard",
+   "num": 4,
+   "numLabel": "4",
+   "words": 3796
+  },
+  {
+   "line": 472,
+   "pov": "Jon",
+   "title": "Jon",
+   "num": 5,
+   "numLabel": "5",
+   "words": 3263
+  },
+  {
+   "line": 566,
+   "pov": "Catelyn",
+   "title": "Catelyn",
+   "num": 6,
+   "numLabel": "6",
+   "words": 3507
+  },
+  {
+   "line": 685,
+   "pov": "Arya",
+   "title": "Arya",
+   "num": 7,
+   "numLabel": "7",
+   "words": 2727
+  },
+  {
+   "line": 780,
+   "pov": "Bran",
+   "title": "Bran",
+   "num": 8,
+   "numLabel": "8",
+   "words": 3807
+  },
+  {
+   "line": 880,
+   "pov": "Tyrion",
+   "title": "Tyrion",
+   "num": 9,
+   "numLabel": "9",
+   "words": 2157
+  },
+  {
+   "line": 955,
+   "pov": "Jon",
+   "title": "Jon",
+   "num": 10,
+   "numLabel": "10",
+   "words": 2042
+  },
+  {
+   "line": 1046,
+   "pov": "Daenerys",
+   "title": "Daenerys",
+   "num": 11,
+   "numLabel": "11",
+   "words": 3882
+  },
+  {
+   "line": 1130,
+   "pov": "Eddard",
+   "title": "Eddard",
+   "num": 12,
+   "numLabel": "12",
+   "words": 3243
+  },
+  {
+   "line": 1222,
+   "pov": "Tyrion",
+   "title": "Tyrion",
+   "num": 13,
+   "numLabel": "13",
+   "words": 3562
+  },
+  {
+   "line": 1306,
+   "pov": "Catelyn",
+   "title": "Catelyn",
+   "num": 14,
+   "numLabel": "14",
+   "words": 3875
+  },
+  {
+   "line": 1439,
+   "pov": "Sansa",
+   "title": "Sansa",
+   "num": 15,
+   "numLabel": "15",
+   "words": 5122
+  },
+  {
+   "line": 1573,
+   "pov": "Eddard",
+   "title": "Eddard",
+   "num": 16,
+   "numLabel": "16",
+   "words": 2329
+  },
+  {
+   "line": 1655,
+   "pov": "Bran",
+   "title": "Bran",
+   "num": 17,
+   "numLabel": "17",
+   "words": 1714
+  },
+  {
+   "line": 1724,
+   "pov": "Catelyn",
+   "title": "Catelyn",
+   "num": 18,
+   "numLabel": "18",
+   "words": 4031
+  },
+  {
+   "line": 1839,
+   "pov": "Jon",
+   "title": "Jon",
+   "num": 19,
+   "numLabel": "19",
+   "words": 5205
+  },
+  {
+   "line": 1981,
+   "pov": "Eddard",
+   "title": "Eddard",
+   "num": 20,
+   "numLabel": "20",
+   "words": 4289
+  },
+  {
+   "line": 2105,
+   "pov": "Tyrion",
+   "title": "Tyrion",
+   "num": 21,
+   "numLabel": "21",
+   "words": 4414
+  },
+  {
+   "line": 2225,
+   "pov": "Arya",
+   "title": "Arya",
+   "num": 22,
+   "numLabel": "22",
+   "words": 3919
+  },
+  {
+   "line": 2335,
+   "pov": "Daenerys",
+   "title": "Daenerys",
+   "num": 23,
+   "numLabel": "23",
+   "words": 4252
+  },
+  {
+   "line": 2441,
+   "pov": "Bran",
+   "title": "Bran",
+   "num": 24,
+   "numLabel": "24",
+   "words": 4699
+  },
+  {
+   "line": 2558,
+   "pov": "Eddard",
+   "title": "Eddard",
+   "num": 25,
+   "numLabel": "25",
+   "words": 3258
+  },
+  {
+   "line": 2655,
+   "pov": "Jon",
+   "title": "Jon",
+   "num": 26,
+   "numLabel": "26",
+   "words": 4920
+  },
+  {
+   "line": 2791,
+   "pov": "Eddard",
+   "title": "Eddard",
+   "num": 27,
+   "numLabel": "27",
+   "words": 4135
+  },
+  {
+   "line": 2905,
+   "pov": "Catelyn",
+   "title": "Catelyn",
+   "num": 28,
+   "numLabel": "28",
+   "words": 3580
+  },
+  {
+   "line": 2996,
+   "pov": "Sansa",
+   "title": "Sansa",
+   "num": 29,
+   "numLabel": "29",
+   "words": 4548
+  },
+  {
+   "line": 3081,
+   "pov": "Eddard",
+   "title": "Eddard",
+   "num": 30,
+   "numLabel": "30",
+   "words": 7283
+  },
+  {
+   "line": 3265,
+   "pov": "Tyrion",
+   "title": "Tyrion",
+   "num": 31,
+   "numLabel": "31",
+   "words": 5443
+  },
+  {
+   "line": 3397,
+   "pov": "Arya",
+   "title": "Arya",
+   "num": 32,
+   "numLabel": "32",
+   "words": 4812
+  },
+  {
+   "line": 3513,
+   "pov": "Eddard",
+   "title": "Eddard",
+   "num": 33,
+   "numLabel": "33",
+   "words": 3026
+  },
+  {
+   "line": 3600,
+   "pov": "Catelyn",
+   "title": "Catelyn",
+   "num": 34,
+   "numLabel": "34",
+   "words": 7402
+  },
+  {
+   "line": 3765,
+   "pov": "Eddard",
+   "title": "Eddard",
+   "num": 35,
+   "numLabel": "35",
+   "words": 2490
+  },
+  {
+   "line": 3826,
+   "pov": "Daenerys",
+   "title": "Daenerys",
+   "num": 36,
+   "numLabel": "36",
+   "words": 3818
+  },
+  {
+   "line": 3915,
+   "pov": "Bran",
+   "title": "Bran",
+   "num": 37,
+   "numLabel": "37",
+   "words": 5084
+  },
+  {
+   "line": 4071,
+   "pov": "Tyrion",
+   "title": "Tyrion",
+   "num": 38,
+   "numLabel": "38",
+   "words": 5174
+  },
+  {
+   "line": 4211,
+   "pov": "Eddard",
+   "title": "Eddard",
+   "num": 39,
+   "numLabel": "39",
+   "words": 2495
+  },
+  {
+   "line": 4309,
+   "pov": "Catelyn",
+   "title": "Catelyn",
+   "num": 40,
+   "numLabel": "40",
+   "words": 4879
+  },
+  {
+   "line": 4427,
+   "pov": "Jon",
+   "title": "Jon",
+   "num": 41,
+   "numLabel": "41",
+   "words": 2954
+  },
+  {
+   "line": 4513,
+   "pov": "Tyrion",
+   "title": "Tyrion",
+   "num": 42,
+   "numLabel": "42",
+   "words": 3560
+  },
+  {
+   "line": 4611,
+   "pov": "Eddard",
+   "title": "Eddard",
+   "num": 43,
+   "numLabel": "43",
+   "words": 3555
+  },
+  {
+   "line": 4707,
+   "pov": "Sansa",
+   "title": "Sansa",
+   "num": 44,
+   "numLabel": "44",
+   "words": 2974
+  },
+  {
+   "line": 4794,
+   "pov": "Eddard",
+   "title": "Eddard",
+   "num": 45,
+   "numLabel": "45",
+   "words": 3270
+  },
+  {
+   "line": 4892,
+   "pov": "Daenerys",
+   "title": "Daenerys",
+   "num": 46,
+   "numLabel": "46",
+   "words": 4467
+  },
+  {
+   "line": 4998,
+   "pov": "Eddard",
+   "title": "Eddard",
+   "num": 47,
+   "numLabel": "47",
+   "words": 5001
+  },
+  {
+   "line": 5148,
+   "pov": "Jon",
+   "title": "Jon",
+   "num": 48,
+   "numLabel": "48",
+   "words": 2951
+  },
+  {
+   "line": 5237,
+   "pov": "Eddard",
+   "title": "Eddard",
+   "num": 49,
+   "numLabel": "49",
+   "words": 2247
+  },
+  {
+   "line": 5305,
+   "pov": "Arya",
+   "title": "Arya",
+   "num": 50,
+   "numLabel": "50",
+   "words": 4680
+  },
+  {
+   "line": 5427,
+   "pov": "Sansa",
+   "title": "Sansa",
+   "num": 51,
+   "numLabel": "51",
+   "words": 3780
+  },
+  {
+   "line": 5528,
+   "pov": "Jon",
+   "title": "Jon",
+   "num": 52,
+   "numLabel": "52",
+   "words": 6032
+  },
+  {
+   "line": 5694,
+   "pov": "Bran",
+   "title": "Bran",
+   "num": 53,
+   "numLabel": "53",
+   "words": 5614
+  },
+  {
+   "line": 5808,
+   "pov": "Daenerys",
+   "title": "Daenerys",
+   "num": 54,
+   "numLabel": "54",
+   "words": 4395
+  },
+  {
+   "line": 5913,
+   "pov": "Catelyn",
+   "title": "Catelyn",
+   "num": 55,
+   "numLabel": "55",
+   "words": 4386
+  },
+  {
+   "line": 6019,
+   "pov": "Tyrion",
+   "title": "Tyrion",
+   "num": 56,
+   "numLabel": "56",
+   "words": 3708
+  },
+  {
+   "line": 6128,
+   "pov": "Sansa",
+   "title": "Sansa",
+   "num": 57,
+   "numLabel": "57",
+   "words": 3396
+  },
+  {
+   "line": 6218,
+   "pov": "Eddard",
+   "title": "Eddard",
+   "num": 58,
+   "numLabel": "58",
+   "words": 3555
+  },
+  {
+   "line": 6305,
+   "pov": "Catelyn",
+   "title": "Catelyn",
+   "num": 59,
+   "numLabel": "59",
+   "words": 5205
+  },
+  {
+   "line": 6448,
+   "pov": "Jon",
+   "title": "Jon",
+   "num": 60,
+   "numLabel": "60",
+   "words": 4946
+  },
+  {
+   "line": 6576,
+   "pov": "Daenerys",
+   "title": "Daenerys",
+   "num": 61,
+   "numLabel": "61",
+   "words": 3761
+  },
+  {
+   "line": 6686,
+   "pov": "Tyrion",
+   "title": "Tyrion",
+   "num": 62,
+   "numLabel": "62",
+   "words": 7168
+  },
+  {
+   "line": 6856,
+   "pov": "Catelyn",
+   "title": "Catelyn",
+   "num": 63,
+   "numLabel": "63",
+   "words": 3065
+  },
+  {
+   "line": 6937,
+   "pov": "Daenerys",
+   "title": "Daenerys",
+   "num": 64,
+   "numLabel": "64",
+   "words": 5244
+  },
+  {
+   "line": 7095,
+   "pov": "Arya",
+   "title": "Arya",
+   "num": 65,
+   "numLabel": "65",
+   "words": 4987
+  },
+  {
+   "line": 7206,
+   "pov": "Bran",
+   "title": "Bran",
+   "num": 66,
+   "numLabel": "66",
+   "words": 4270
+  },
+  {
+   "line": 7436,
+   "pov": "Sansa",
+   "title": "Sansa",
+   "num": 67,
+   "numLabel": "67",
+   "words": 3726
+  },
+  {
+   "line": 7629,
+   "pov": "Daenerys",
+   "title": "Daenerys",
+   "num": 68,
+   "numLabel": "68",
+   "words": 4188
+  },
+  {
+   "line": 7864,
+   "pov": "Tyrion",
+   "title": "Tyrion",
+   "num": 69,
+   "numLabel": "69",
+   "words": 3512
+  },
+  {
+   "line": 8065,
+   "pov": "Jon",
+   "title": "Jon",
+   "num": 70,
+   "numLabel": "70",
+   "words": 4945
+  },
+  {
+   "line": 8354,
+   "pov": "Catelyn",
+   "title": "Catelyn",
+   "num": 71,
+   "numLabel": "71",
+   "words": 4570
+  },
+  {
+   "line": 8605,
+   "pov": "Daenerys",
+   "title": "Daenerys",
+   "num": 72,
+   "numLabel": "72",
+   "words": 3591
+  }
+ ],
+ "2": [
+  {
+   "line": 5,
+   "pov": "Prologue",
+   "title": "Prologue",
+   "numLabel": "P",
+   "words": 10118
+  },
+  {
+   "line": 207,
+   "pov": "Arya",
+   "title": "Arya",
+   "num": 1,
+   "numLabel": "1",
+   "words": 2544
+  },
+  {
+   "line": 260,
+   "pov": "Sansa",
+   "title": "Sansa",
+   "num": 2,
+   "numLabel": "2",
+   "words": 4751
+  },
+  {
+   "line": 388,
+   "pov": "Tyrion",
+   "title": "Tyrion",
+   "num": 3,
+   "numLabel": "3",
+   "words": 5604
+  },
+  {
+   "line": 559,
+   "pov": "Bran",
+   "title": "Bran",
+   "num": 4,
+   "numLabel": "4",
+   "words": 3573
+  },
+  {
+   "line": 657,
+   "pov": "Arya",
+   "title": "Arya",
+   "num": 5,
+   "numLabel": "5",
+   "words": 3730
+  },
+  {
+   "line": 782,
+   "pov": "Jon",
+   "title": "Jon",
+   "num": 6,
+   "numLabel": "6",
+   "words": 4682
+  },
+  {
+   "line": 911,
+   "pov": "Catelyn",
+   "title": "Catelyn",
+   "num": 7,
+   "numLabel": "7",
+   "words": 4973
+  },
+  {
+   "line": 1047,
+   "pov": "Tyrion",
+   "title": "Tyrion",
+   "num": 8,
+   "numLabel": "8",
+   "words": 4579
+  },
+  {
+   "line": 1204,
+   "pov": "Arya",
+   "title": "Arya",
+   "num": 9,
+   "numLabel": "9",
+   "words": 3121
+  },
+  {
+   "line": 1268,
+   "pov": "Davos",
+   "title": "Davos",
+   "num": 10,
+   "numLabel": "10",
+   "words": 6486
+  },
+  {
+   "line": 1408,
+   "pov": "Theon",
+   "title": "Theon",
+   "num": 11,
+   "numLabel": "11",
+   "words": 8153
+  },
+  {
+   "line": 1604,
+   "pov": "Daenerys",
+   "title": "Daenerys",
+   "num": 12,
+   "numLabel": "12",
+   "words": 5554
+  },
+  {
+   "line": 1718,
+   "pov": "Jon",
+   "title": "Jon",
+   "num": 13,
+   "numLabel": "13",
+   "words": 2401
+  },
+  {
+   "line": 1778,
+   "pov": "Arya",
+   "title": "Arya",
+   "num": 14,
+   "numLabel": "14",
+   "words": 5622
+  },
+  {
+   "line": 1896,
+   "pov": "Tyrion",
+   "title": "Tyrion",
+   "num": 15,
+   "numLabel": "15",
+   "words": 4802
+  },
+  {
+   "line": 2043,
+   "pov": "Bran",
+   "title": "Bran",
+   "num": 16,
+   "numLabel": "16",
+   "words": 6119
+  },
+  {
+   "line": 2197,
+   "pov": "Tyrion",
+   "title": "Tyrion",
+   "num": 17,
+   "numLabel": "17",
+   "words": 5595
+  },
+  {
+   "line": 2395,
+   "pov": "Sansa",
+   "title": "Sansa",
+   "num": 18,
+   "numLabel": "18",
+   "words": 3325
+  },
+  {
+   "line": 2486,
+   "pov": "Arya",
+   "title": "Arya",
+   "num": 19,
+   "numLabel": "19",
+   "words": 5991
+  },
+  {
+   "line": 2657,
+   "pov": "Tyrion",
+   "title": "Tyrion",
+   "num": 20,
+   "numLabel": "20",
+   "words": 5172
+  },
+  {
+   "line": 2802,
+   "pov": "Bran",
+   "title": "Bran",
+   "num": 21,
+   "numLabel": "21",
+   "words": 3635
+  },
+  {
+   "line": 2878,
+   "pov": "Catelyn",
+   "title": "Catelyn",
+   "num": 22,
+   "numLabel": "22",
+   "words": 6820
+  },
+  {
+   "line": 3032,
+   "pov": "Jon",
+   "title": "Jon",
+   "num": 23,
+   "numLabel": "23",
+   "words": 7865
+  },
+  {
+   "line": 3253,
+   "pov": "Theon",
+   "title": "Theon",
+   "num": 24,
+   "numLabel": "24",
+   "words": 6657
+  },
+  {
+   "line": 3474,
+   "pov": "Tyrion",
+   "title": "Tyrion",
+   "num": 25,
+   "numLabel": "25",
+   "words": 5056
+  },
+  {
+   "line": 3647,
+   "pov": "Arya",
+   "title": "Arya",
+   "num": 26,
+   "numLabel": "26",
+   "words": 2820
+  },
+  {
+   "line": 3698,
+   "pov": "Daenerys",
+   "title": "Daenerys",
+   "num": 27,
+   "numLabel": "27",
+   "words": 3589
+  },
+  {
+   "line": 3783,
+   "pov": "Bran",
+   "title": "Bran",
+   "num": 28,
+   "numLabel": "28",
+   "words": 3340
+  },
+  {
+   "line": 3910,
+   "pov": "Tyrion",
+   "title": "Tyrion",
+   "num": 29,
+   "numLabel": "29",
+   "words": 3416
+  },
+  {
+   "line": 4014,
+   "pov": "Arya",
+   "title": "Arya",
+   "num": 30,
+   "numLabel": "30",
+   "words": 5068
+  },
+  {
+   "line": 4093,
+   "pov": "Catelyn",
+   "title": "Catelyn",
+   "num": 31,
+   "numLabel": "31",
+   "words": 4973
+  },
+  {
+   "line": 4248,
+   "pov": "Sansa",
+   "title": "Sansa",
+   "num": 32,
+   "numLabel": "32",
+   "words": 3018
+  },
+  {
+   "line": 4351,
+   "pov": "Catelyn",
+   "title": "Catelyn",
+   "num": 33,
+   "numLabel": "33",
+   "words": 3857
+  },
+  {
+   "line": 4434,
+   "pov": "Jon",
+   "title": "Jon",
+   "num": 34,
+   "numLabel": "34",
+   "words": 3763
+  },
+  {
+   "line": 4535,
+   "pov": "Bran",
+   "title": "Bran",
+   "num": 35,
+   "numLabel": "35",
+   "words": 2612
+  },
+  {
+   "line": 4630,
+   "pov": "Tyrion",
+   "title": "Tyrion",
+   "num": 36,
+   "numLabel": "36",
+   "words": 2829
+  },
+  {
+   "line": 4734,
+   "pov": "Theon",
+   "title": "Theon",
+   "num": 37,
+   "numLabel": "37",
+   "words": 3088
+  },
+  {
+   "line": 4817,
+   "pov": "Arya",
+   "title": "Arya",
+   "num": 38,
+   "numLabel": "38",
+   "words": 3318
+  },
+  {
+   "line": 4883,
+   "pov": "Catelyn",
+   "title": "Catelyn",
+   "num": 39,
+   "numLabel": "39",
+   "words": 5623
+  },
+  {
+   "line": 5058,
+   "pov": "Daenerys",
+   "title": "Daenerys",
+   "num": 40,
+   "numLabel": "40",
+   "words": 4339
+  },
+  {
+   "line": 5175,
+   "pov": "Tyrion",
+   "title": "Tyrion",
+   "num": 41,
+   "numLabel": "41",
+   "words": 5542
+  },
+  {
+   "line": 5313,
+   "pov": "Davos",
+   "title": "Davos",
+   "num": 42,
+   "numLabel": "42",
+   "words": 6840
+  },
+  {
+   "line": 5495,
+   "pov": "Jon",
+   "title": "Jon",
+   "num": 43,
+   "numLabel": "43",
+   "words": 3176
+  },
+  {
+   "line": 5589,
+   "pov": "Tyrion",
+   "title": "Tyrion",
+   "num": 44,
+   "numLabel": "44",
+   "words": 4897
+  },
+  {
+   "line": 5742,
+   "pov": "Catelyn",
+   "title": "Catelyn",
+   "num": 45,
+   "numLabel": "45",
+   "words": 4468
+  },
+  {
+   "line": 5850,
+   "pov": "Bran",
+   "title": "Bran",
+   "num": 46,
+   "numLabel": "46",
+   "words": 3781
+  },
+  {
+   "line": 5948,
+   "pov": "Arya",
+   "title": "Arya",
+   "num": 47,
+   "numLabel": "47",
+   "words": 7035
+  },
+  {
+   "line": 6156,
+   "pov": "Daenerys",
+   "title": "Daenerys",
+   "num": 48,
+   "numLabel": "48",
+   "words": 4328
+  },
+  {
+   "line": 6252,
+   "pov": "Tyrion",
+   "title": "Tyrion",
+   "num": 49,
+   "numLabel": "49",
+   "words": 3555
+  },
+  {
+   "line": 6331,
+   "pov": "Theon",
+   "title": "Theon",
+   "num": 50,
+   "numLabel": "50",
+   "words": 5466
+  },
+  {
+   "line": 6465,
+   "pov": "Jon",
+   "title": "Jon",
+   "num": 51,
+   "numLabel": "51",
+   "words": 4811
+  },
+  {
+   "line": 6608,
+   "pov": "Sansa",
+   "title": "Sansa",
+   "num": 52,
+   "numLabel": "52",
+   "words": 4015
+  },
+  {
+   "line": 6706,
+   "pov": "Jon",
+   "title": "Jon",
+   "num": 53,
+   "numLabel": "53",
+   "words": 3240
+  },
+  {
+   "line": 6806,
+   "pov": "Tyrion",
+   "title": "Tyrion",
+   "num": 54,
+   "numLabel": "54",
+   "words": 3276
+  },
+  {
+   "line": 6929,
+   "pov": "Catelyn",
+   "title": "Catelyn",
+   "num": 55,
+   "numLabel": "55",
+   "words": 5646
+  },
+  {
+   "line": 7105,
+   "pov": "Theon",
+   "title": "Theon",
+   "num": 56,
+   "numLabel": "56",
+   "words": 3753
+  },
+  {
+   "line": 7186,
+   "pov": "Sansa",
+   "title": "Sansa",
+   "num": 57,
+   "numLabel": "57",
+   "words": 2141
+  },
+  {
+   "line": 7231,
+   "pov": "Davos",
+   "title": "Davos",
+   "num": 58,
+   "numLabel": "58",
+   "words": 6087
+  },
+  {
+   "line": 7314,
+   "pov": "Tyrion",
+   "title": "Tyrion",
+   "num": 59,
+   "numLabel": "59",
+   "words": 2303
+  },
+  {
+   "line": 7359,
+   "pov": "Sansa",
+   "title": "Sansa",
+   "num": 60,
+   "numLabel": "60",
+   "words": 2515
+  },
+  {
+   "line": 7424,
+   "pov": "Tyrion",
+   "title": "Tyrion",
+   "num": 61,
+   "numLabel": "61",
+   "words": 5975
+  },
+  {
+   "line": 7532,
+   "pov": "Daenerys",
+   "title": "Daenerys",
+   "num": 62,
+   "numLabel": "62",
+   "words": 4958
+  },
+  {
+   "line": 7671,
+   "pov": "Arya",
+   "title": "Arya",
+   "num": 63,
+   "numLabel": "63",
+   "words": 6621
+  },
+  {
+   "line": 7837,
+   "pov": "Sansa",
+   "title": "Sansa",
+   "num": 64,
+   "numLabel": "64",
+   "words": 3788
+  },
+  {
+   "line": 7914,
+   "pov": "Theon",
+   "title": "Theon",
+   "num": 65,
+   "numLabel": "65",
+   "words": 4876
+  },
+  {
+   "line": 8052,
+   "pov": "Tyrion",
+   "title": "Tyrion",
+   "num": 66,
+   "numLabel": "66",
+   "words": 3793
+  },
+  {
+   "line": 8128,
+   "pov": "Jon",
+   "title": "Jon",
+   "num": 67,
+   "numLabel": "67",
+   "words": 4452
+  },
+  {
+   "line": 8254,
+   "pov": "Bran",
+   "title": "Bran",
+   "num": 68,
+   "numLabel": "68",
+   "words": 4539
+  }
+ ],
+ "3": [
+  {
+   "line": 11,
+   "pov": "Prologue",
+   "title": "Prologue",
+   "numLabel": "P",
+   "words": 6571
+  },
+  {
+   "line": 146,
+   "pov": "Jaime",
+   "title": "Jaime",
+   "num": 1,
+   "numLabel": "1",
+   "words": 5537
+  },
+  {
+   "line": 291,
+   "pov": "Catelyn",
+   "title": "Catelyn",
+   "num": 2,
+   "numLabel": "2",
+   "words": 3639
+  },
+  {
+   "line": 388,
+   "pov": "Arya",
+   "title": "Arya",
+   "num": 3,
+   "numLabel": "3",
+   "words": 3763
+  },
+  {
+   "line": 477,
+   "pov": "Tyrion",
+   "title": "Tyrion",
+   "num": 4,
+   "numLabel": "4",
+   "words": 5017
+  },
+  {
+   "line": 628,
+   "pov": "Davos",
+   "title": "Davos",
+   "num": 5,
+   "numLabel": "5",
+   "words": 3131
+  },
+  {
+   "line": 673,
+   "pov": "Sansa",
+   "title": "Sansa",
+   "num": 6,
+   "numLabel": "6",
+   "words": 5700
+  },
+  {
+   "line": 832,
+   "pov": "Jon",
+   "title": "Jon",
+   "num": 7,
+   "numLabel": "7",
+   "words": 5166
+  },
+  {
+   "line": 977,
+   "pov": "Daenerys",
+   "title": "Daenerys",
+   "num": 8,
+   "numLabel": "8",
+   "words": 6262
+  },
+  {
+   "line": 1136,
+   "pov": "Bran",
+   "title": "Bran",
+   "num": 9,
+   "numLabel": "9",
+   "words": 4106
+  },
+  {
+   "line": 1247,
+   "pov": "Davos",
+   "title": "Davos",
+   "num": 10,
+   "numLabel": "10",
+   "words": 4870
+  },
+  {
+   "line": 1382,
+   "pov": "Jaime",
+   "title": "Jaime",
+   "num": 11,
+   "numLabel": "11",
+   "words": 5283
+  },
+  {
+   "line": 1540,
+   "pov": "Tyrion",
+   "title": "Tyrion",
+   "num": 12,
+   "numLabel": "12",
+   "words": 4445
+  },
+  {
+   "line": 1674,
+   "pov": "Arya",
+   "title": "Arya",
+   "num": 13,
+   "numLabel": "13",
+   "words": 5570
+  },
+  {
+   "line": 1859,
+   "pov": "Catelyn",
+   "title": "Catelyn",
+   "num": 14,
+   "numLabel": "14",
+   "words": 5047
+  },
+  {
+   "line": 1993,
+   "pov": "Jon",
+   "title": "Jon",
+   "num": 15,
+   "numLabel": "15",
+   "words": 6818
+  },
+  {
+   "line": 2175,
+   "pov": "Sansa",
+   "title": "Sansa",
+   "num": 16,
+   "numLabel": "16",
+   "words": 2431
+  },
+  {
+   "line": 2228,
+   "pov": "Arya",
+   "title": "Arya",
+   "num": 17,
+   "numLabel": "17",
+   "words": 3354
+  },
+  {
+   "line": 2309,
+   "pov": "Samwell",
+   "title": "Samwell",
+   "num": 18,
+   "numLabel": "18",
+   "words": 7173
+  },
+  {
+   "line": 2429,
+   "pov": "Tyrion",
+   "title": "Tyrion",
+   "num": 19,
+   "numLabel": "19",
+   "words": 6949
+  },
+  {
+   "line": 2627,
+   "pov": "Catelyn",
+   "title": "Catelyn",
+   "num": 20,
+   "numLabel": "20",
+   "words": 4322
+  },
+  {
+   "line": 2745,
+   "pov": "Jaime",
+   "title": "Jaime",
+   "num": 21,
+   "numLabel": "21",
+   "words": 4653
+  },
+  {
+   "line": 2873,
+   "pov": "Arya",
+   "title": "Arya",
+   "num": 22,
+   "numLabel": "22",
+   "words": 4741
+  },
+  {
+   "line": 3001,
+   "pov": "Daenerys",
+   "title": "Daenerys",
+   "num": 23,
+   "numLabel": "23",
+   "words": 7698
+  },
+  {
+   "line": 3187,
+   "pov": "Bran",
+   "title": "Bran",
+   "num": 24,
+   "numLabel": "24",
+   "words": 4770
+  },
+  {
+   "line": 3310,
+   "pov": "Davos",
+   "title": "Davos",
+   "num": 25,
+   "numLabel": "25",
+   "words": 3943
+  },
+  {
+   "line": 3399,
+   "pov": "Jon",
+   "title": "Jon",
+   "num": 26,
+   "numLabel": "26",
+   "words": 4575
+  },
+  {
+   "line": 3500,
+   "pov": "Daenerys",
+   "title": "Daenerys",
+   "num": 27,
+   "numLabel": "27",
+   "words": 5403
+  },
+  {
+   "line": 3645,
+   "pov": "Sansa",
+   "title": "Sansa",
+   "num": 28,
+   "numLabel": "28",
+   "words": 4772
+  },
+  {
+   "line": 3779,
+   "pov": "Arya",
+   "title": "Arya",
+   "num": 29,
+   "numLabel": "29",
+   "words": 3822
+  },
+  {
+   "line": 3873,
+   "pov": "Jon",
+   "title": "Jon",
+   "num": 30,
+   "numLabel": "30",
+   "words": 2819
+  },
+  {
+   "line": 3914,
+   "pov": "Jaime",
+   "title": "Jaime",
+   "num": 31,
+   "numLabel": "31",
+   "words": 4289
+  },
+  {
+   "line": 4036,
+   "pov": "Tyrion",
+   "title": "Tyrion",
+   "num": 32,
+   "numLabel": "32",
+   "words": 5846
+  },
+  {
+   "line": 4187,
+   "pov": "Samwell",
+   "title": "Samwell",
+   "num": 33,
+   "numLabel": "33",
+   "words": 7285
+  },
+  {
+   "line": 4381,
+   "pov": "Arya",
+   "title": "Arya",
+   "num": 34,
+   "numLabel": "34",
+   "words": 4825
+  },
+  {
+   "line": 4522,
+   "pov": "Catelyn",
+   "title": "Catelyn",
+   "num": 35,
+   "numLabel": "35",
+   "words": 5131
+  },
+  {
+   "line": 4658,
+   "pov": "Davos",
+   "title": "Davos",
+   "num": 36,
+   "numLabel": "36",
+   "words": 5544
+  },
+  {
+   "line": 4808,
+   "pov": "Jaime",
+   "title": "Jaime",
+   "num": 37,
+   "numLabel": "37",
+   "words": 5262
+  },
+  {
+   "line": 4935,
+   "pov": "Tyrion",
+   "title": "Tyrion",
+   "num": 38,
+   "numLabel": "38",
+   "words": 4767
+  },
+  {
+   "line": 5058,
+   "pov": "Arya",
+   "title": "Arya",
+   "num": 39,
+   "numLabel": "39",
+   "words": 5536
+  },
+  {
+   "line": 5208,
+   "pov": "Bran",
+   "title": "Bran",
+   "num": 40,
+   "numLabel": "40",
+   "words": 3791
+  },
+  {
+   "line": 5312,
+   "pov": "Jon",
+   "title": "Jon",
+   "num": 41,
+   "numLabel": "41",
+   "words": 5602
+  },
+  {
+   "line": 5434,
+   "pov": "Daenerys",
+   "title": "Daenerys",
+   "num": 42,
+   "numLabel": "42",
+   "words": 7044
+  },
+  {
+   "line": 5635,
+   "pov": "Arya",
+   "title": "Arya",
+   "num": 43,
+   "numLabel": "43",
+   "words": 4889
+  },
+  {
+   "line": 5766,
+   "pov": "Jaime",
+   "title": "Jaime",
+   "num": 44,
+   "numLabel": "44",
+   "words": 6118
+  },
+  {
+   "line": 5933,
+   "pov": "Catelyn",
+   "title": "Catelyn",
+   "num": 45,
+   "numLabel": "45",
+   "words": 6412
+  },
+  {
+   "line": 6067,
+   "pov": "Samwell",
+   "title": "Samwell",
+   "num": 46,
+   "numLabel": "46",
+   "words": 4240
+  },
+  {
+   "line": 6149,
+   "pov": "Arya",
+   "title": "Arya",
+   "num": 47,
+   "numLabel": "47",
+   "words": 4168
+  },
+  {
+   "line": 6231,
+   "pov": "Jon",
+   "title": "Jon",
+   "num": 48,
+   "numLabel": "48",
+   "words": 3662
+  },
+  {
+   "line": 6331,
+   "pov": "Catelyn",
+   "title": "Catelyn",
+   "num": 49,
+   "numLabel": "49",
+   "words": 5950
+  },
+  {
+   "line": 6486,
+   "pov": "Arya",
+   "title": "Arya",
+   "num": 50,
+   "numLabel": "50",
+   "words": 2458
+  },
+  {
+   "line": 6535,
+   "pov": "Catelyn",
+   "title": "Catelyn",
+   "num": 51,
+   "numLabel": "51",
+   "words": 4853
+  },
+  {
+   "line": 6608,
+   "pov": "Arya",
+   "title": "Arya",
+   "num": 52,
+   "numLabel": "52",
+   "words": 1703
+  },
+  {
+   "line": 6640,
+   "pov": "Tyrion",
+   "title": "Tyrion",
+   "num": 53,
+   "numLabel": "53",
+   "words": 3760
+  },
+  {
+   "line": 6752,
+   "pov": "Davos",
+   "title": "Davos",
+   "num": 54,
+   "numLabel": "54",
+   "words": 5861
+  },
+  {
+   "line": 6905,
+   "pov": "Jon",
+   "title": "Jon",
+   "num": 55,
+   "numLabel": "55",
+   "words": 6505
+  },
+  {
+   "line": 7018,
+   "pov": "Bran",
+   "title": "Bran",
+   "num": 56,
+   "numLabel": "56",
+   "words": 7219
+  },
+  {
+   "line": 7189,
+   "pov": "Daenerys",
+   "title": "Daenerys",
+   "num": 57,
+   "numLabel": "57",
+   "words": 6893
+  },
+  {
+   "line": 7345,
+   "pov": "Tyrion",
+   "title": "Tyrion",
+   "num": 58,
+   "numLabel": "58",
+   "words": 2041
+  },
+  {
+   "line": 7389,
+   "pov": "Sansa",
+   "title": "Sansa",
+   "num": 59,
+   "numLabel": "59",
+   "words": 3412
+  },
+  {
+   "line": 7485,
+   "pov": "Tyrion",
+   "title": "Tyrion",
+   "num": 60,
+   "numLabel": "60",
+   "words": 8680
+  },
+  {
+   "line": 7657,
+   "pov": "Sansa",
+   "title": "Sansa",
+   "num": 61,
+   "numLabel": "61",
+   "words": 3725
+  },
+  {
+   "line": 7747,
+   "pov": "Jaime",
+   "title": "Jaime",
+   "num": 62,
+   "numLabel": "62",
+   "words": 5230
+  },
+  {
+   "line": 7916,
+   "pov": "Davos",
+   "title": "Davos",
+   "num": 63,
+   "numLabel": "63",
+   "words": 3809
+  },
+  {
+   "line": 8027,
+   "pov": "Jon",
+   "title": "Jon",
+   "num": 64,
+   "numLabel": "64",
+   "words": 5382
+  },
+  {
+   "line": 8121,
+   "pov": "Arya",
+   "title": "Arya",
+   "num": 65,
+   "numLabel": "65",
+   "words": 4217
+  },
+  {
+   "line": 8194,
+   "pov": "Tyrion",
+   "title": "Tyrion",
+   "num": 66,
+   "numLabel": "66",
+   "words": 6631
+  },
+  {
+   "line": 8410,
+   "pov": "Jaime",
+   "title": "Jaime",
+   "num": 67,
+   "numLabel": "67",
+   "words": 5311
+  },
+  {
+   "line": 8553,
+   "pov": "Sansa",
+   "title": "Sansa",
+   "num": 68,
+   "numLabel": "68",
+   "words": 7242
+  },
+  {
+   "line": 8739,
+   "pov": "Jon",
+   "title": "Jon",
+   "num": 69,
+   "numLabel": "69",
+   "words": 5038
+  },
+  {
+   "line": 8847,
+   "pov": "Tyrion",
+   "title": "Tyrion",
+   "num": 70,
+   "numLabel": "70",
+   "words": 6348
+  },
+  {
+   "line": 8976,
+   "pov": "Daenerys",
+   "title": "Daenerys",
+   "num": 71,
+   "numLabel": "71",
+   "words": 6973
+  },
+  {
+   "line": 9149,
+   "pov": "Jaime",
+   "title": "Jaime",
+   "num": 72,
+   "numLabel": "72",
+   "words": 5310
+  },
+  {
+   "line": 9313,
+   "pov": "Jon",
+   "title": "Jon",
+   "num": 73,
+   "numLabel": "73",
+   "words": 5772
+  },
+  {
+   "line": 9462,
+   "pov": "Arya",
+   "title": "Arya",
+   "num": 74,
+   "numLabel": "74",
+   "words": 5644
+  },
+  {
+   "line": 9610,
+   "pov": "Samwell",
+   "title": "Samwell",
+   "num": 75,
+   "numLabel": "75",
+   "words": 4042
+  },
+  {
+   "line": 9694,
+   "pov": "Jon",
+   "title": "Jon",
+   "num": 76,
+   "numLabel": "76",
+   "words": 3172
+  },
+  {
+   "line": 9780,
+   "pov": "Tyrion",
+   "title": "Tyrion",
+   "num": 77,
+   "numLabel": "77",
+   "words": 4302
+  },
+  {
+   "line": 9917,
+   "pov": "Samwell",
+   "title": "Samwell",
+   "num": 78,
+   "numLabel": "78",
+   "words": 4622
+  },
+  {
+   "line": 10037,
+   "pov": "Jon",
+   "title": "Jon",
+   "num": 79,
+   "numLabel": "79",
+   "words": 4032
+  },
+  {
+   "line": 10168,
+   "pov": "Sansa",
+   "title": "Sansa",
+   "num": 80,
+   "numLabel": "80",
+   "words": 6877
+  },
+  {
+   "line": 10470,
+   "pov": "Epilogue",
+   "title": "Epilogue",
+   "numLabel": "E",
+   "words": 4875
+  }
+ ],
+ "4": [
+  {
+   "line": 5,
+   "title": "Prologue",
+   "pov": "Prologue",
+   "numLabel": "P",
+   "words": 6330
+  },
+  {
+   "line": 648,
+   "title": "The Prophet",
+   "pov": "Aeron Greyjoy",
+   "numLabel": "1",
+   "words": 5817
+  },
+  {
+   "line": 1189,
+   "title": "The Captain of Guards",
+   "pov": "Areo Hotah",
+   "numLabel": "2",
+   "words": 6993
+  },
+  {
+   "line": 1900,
+   "title": "Cersei",
+   "pov": "Cersei Lannister",
+   "numLabel": "3",
+   "words": 4463
+  },
+  {
+   "line": 2316,
+   "title": "Brienne",
+   "pov": "Brienne of Tarth",
+   "numLabel": "4",
+   "words": 6474
+  },
+  {
+   "line": 2954,
+   "title": "Samwell",
+   "pov": "Samwell Tarly",
+   "numLabel": "5",
+   "words": 7039
+  },
+  {
+   "line": 3629,
+   "title": "Arya",
+   "pov": "Arya Stark",
+   "numLabel": "6",
+   "words": 5082
+  },
+  {
+   "line": 4108,
+   "title": "Cersei",
+   "pov": "Cersei Lannister",
+   "numLabel": "7",
+   "words": 7358
+  },
+  {
+   "line": 4824,
+   "title": "Jaime",
+   "pov": "Jaime Lannister",
+   "numLabel": "8",
+   "words": 6118
+  },
+  {
+   "line": 5425,
+   "title": "Brienne",
+   "pov": "Brienne of Tarth",
+   "numLabel": "9",
+   "words": 6930
+  },
+  {
+   "line": 6046,
+   "title": "Sansa",
+   "pov": "Sansa Stark",
+   "numLabel": "10",
+   "words": 5885
+  },
+  {
+   "line": 6634,
+   "title": "The Kraken's Daughter",
+   "pov": "Asha Greyjoy",
+   "numLabel": "11",
+   "words": 5494
+  },
+  {
+   "line": 7198,
+   "title": "Cersei",
+   "pov": "Cersei Lannister",
+   "numLabel": "12",
+   "words": 5707
+  },
+  {
+   "line": 7764,
+   "title": "The Soiled Knight",
+   "pov": "Arys Oakheart",
+   "numLabel": "13",
+   "words": 6214
+  },
+  {
+   "line": 8375,
+   "title": "Brienne",
+   "pov": "Brienne of Tarth",
+   "numLabel": "14",
+   "words": 6857
+  },
+  {
+   "line": 9096,
+   "title": "Samwell",
+   "pov": "Samwell Tarly",
+   "numLabel": "15",
+   "words": 4982
+  },
+  {
+   "line": 9528,
+   "title": "Jaime",
+   "pov": "Jaime Lannister",
+   "numLabel": "16",
+   "words": 4638
+  },
+  {
+   "line": 10060,
+   "title": "Cersei",
+   "pov": "Cersei Lannister",
+   "numLabel": "17",
+   "words": 6954
+  },
+  {
+   "line": 10849,
+   "title": "The Iron Captain",
+   "pov": "Victarion Greyjoy",
+   "numLabel": "18",
+   "words": 4933
+  },
+  {
+   "line": 11382,
+   "title": "The Drowned Man",
+   "pov": "Aeron Greyjoy",
+   "numLabel": "19",
+   "words": 5718
+  },
+  {
+   "line": 11900,
+   "title": "Brienne",
+   "pov": "Brienne of Tarth",
+   "numLabel": "20",
+   "words": 8054
+  },
+  {
+   "line": 12703,
+   "title": "The Queenmaker",
+   "pov": "Arianne Martell",
+   "numLabel": "21",
+   "words": 5795
+  },
+  {
+   "line": 13302,
+   "title": "Arya",
+   "pov": "Arya Stark",
+   "numLabel": "22",
+   "words": 6955
+  },
+  {
+   "line": 14004,
+   "title": "Alayne",
+   "pov": "Sansa Stark",
+   "numLabel": "23",
+   "words": 7015
+  },
+  {
+   "line": 14720,
+   "title": "Cersei",
+   "pov": "Cersei Lannister",
+   "numLabel": "24",
+   "words": 7971
+  },
+  {
+   "line": 15537,
+   "title": "Brienne",
+   "pov": "Brienne of Tarth",
+   "numLabel": "25",
+   "words": 5958
+  },
+  {
+   "line": 16155,
+   "title": "Samwell",
+   "pov": "Samwell Tarly",
+   "numLabel": "26",
+   "words": 5980
+  },
+  {
+   "line": 16715,
+   "title": "Jaime",
+   "pov": "Jaime Lannister",
+   "numLabel": "27",
+   "words": 8182
+  },
+  {
+   "line": 17511,
+   "title": "Cersei",
+   "pov": "Cersei Lannister",
+   "numLabel": "28",
+   "words": 7216
+  },
+  {
+   "line": 18234,
+   "title": "The Reaver",
+   "pov": "Victarion Greyjoy",
+   "numLabel": "29",
+   "words": 7953
+  },
+  {
+   "line": 18955,
+   "title": "Jaime",
+   "pov": "Jaime Lannister",
+   "numLabel": "30",
+   "words": 6434
+  },
+  {
+   "line": 19644,
+   "title": "Brienne",
+   "pov": "Brienne of Tarth",
+   "numLabel": "31",
+   "words": 5636
+  },
+  {
+   "line": 20160,
+   "title": "Cersei",
+   "pov": "Cersei Lannister",
+   "numLabel": "32",
+   "words": 6040
+  },
+  {
+   "line": 20753,
+   "title": "Jaime",
+   "pov": "Jaime Lannister",
+   "numLabel": "33",
+   "words": 7236
+  },
+  {
+   "line": 21464,
+   "title": "Cat of the Canals",
+   "pov": "Arya Stark",
+   "numLabel": "34",
+   "words": 6832
+  },
+  {
+   "line": 22089,
+   "title": "Samwell",
+   "pov": "Samwell Tarly",
+   "numLabel": "35",
+   "words": 4389
+  },
+  {
+   "line": 22451,
+   "title": "Cersei",
+   "pov": "Cersei Lannister",
+   "numLabel": "36",
+   "words": 7412
+  },
+  {
+   "line": 23195,
+   "title": "Brienne",
+   "pov": "Brienne of Tarth",
+   "numLabel": "37",
+   "words": 6671
+  },
+  {
+   "line": 23858,
+   "title": "Jaime",
+   "pov": "Jaime Lannister",
+   "numLabel": "38",
+   "words": 5423
+  },
+  {
+   "line": 24462,
+   "title": "Cersei",
+   "pov": "Cersei Lannister",
+   "numLabel": "39",
+   "words": 5408
+  },
+  {
+   "line": 25065,
+   "title": "The Princess in the Tower",
+   "pov": "Arianne Martell",
+   "numLabel": "40",
+   "words": 8001
+  },
+  {
+   "line": 25814,
+   "title": "Alayne",
+   "pov": "Sansa Stark",
+   "numLabel": "41",
+   "words": 10189
+  },
+  {
+   "line": 26827,
+   "title": "Brienne",
+   "pov": "Brienne of Tarth",
+   "numLabel": "42",
+   "words": 5987
+  },
+  {
+   "line": 27476,
+   "title": "Cersei",
+   "pov": "Cersei Lannister",
+   "numLabel": "43",
+   "words": 6893
+  },
+  {
+   "line": 28161,
+   "title": "Jaime",
+   "pov": "Jaime Lannister",
+   "numLabel": "44",
+   "words": 5959
+  },
+  {
+   "line": 28762,
+   "title": "Samwell",
+   "pov": "Samwell Tarly",
+   "numLabel": "45",
+   "words": 5459
+  }
+ ]
+}
