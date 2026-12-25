@@ -277,8 +277,8 @@ try {
   await sleep(250);
   await shot('cdp-article-book.png');
   await goto('pages/book-dance-with-dragons.html');
-  const bd2 = await evaluate(`({ note: !!document.querySelector('.chapter-note'), table: !!document.querySelector('.chapter-table'), link: document.querySelector('.chapter-note-links a')?.getAttribute('href') })`);
-  check('ADWD: overview note instead of chapter table', bd2.note && !bd2.table && /book-game-of-thrones/.test(bd2.link || ''), JSON.stringify(bd2));
+  const bd2 = await evaluate(`(() => { const d=document.querySelector('.chapter-details'); const r={ rows: d.querySelectorAll('tbody tr').length, povRows: document.querySelectorAll('.pov-row').length, firstPov: document.querySelector('.pov-name')?.textContent.trim(), firstLink: document.querySelector('.pov-name a')?.getAttribute('href'), hasNote: !!document.querySelector('.chapter-note'), hasEpilogue: [...d.querySelectorAll('tbody tr')].some(tr => tr.textContent.includes('Epilogue')), titles: d.querySelectorAll('.ct-pov').length }; d.querySelector('summary').click(); r.openAfter = d.open; return r; })()`);
+  check('ADWD: chapter table with 73 rows, 18 POV bars & titled chapters', bd2.rows === 73 && bd2.povRows === 18 && bd2.openAfter && !bd2.hasNote && bd2.hasEpilogue && bd2.titles > 20, JSON.stringify(bd2));
 
   // -------------------------------------------------- 8. other article types + portals screenshots + errors
   await setViewport(1440, 1400);
@@ -315,6 +315,10 @@ try {
   const mob3 = await evaluate(`({ overflow: document.documentElement.scrollWidth > 390, sw: document.documentElement.scrollWidth, iw: window.innerWidth })`);
   check('mobile: no horizontal overflow on book', !mob3.overflow, JSON.stringify(mob3));
   await shot('cdp-mobile-book.png');
+  await goto('pages/book-dance-with-dragons.html');
+  const mob3b = await evaluate(`({ overflow: document.documentElement.scrollWidth > 390, sw: document.documentElement.scrollWidth, iw: window.innerWidth })`);
+  check('mobile: no horizontal overflow on ADWD book', !mob3b.overflow, JSON.stringify(mob3b));
+  await shot('cdp-mobile-book-adwd.png');
   await goto('characters.html');
   const mob4 = await evaluate(`({ overflow: document.documentElement.scrollWidth > window.innerWidth + 1, sw: document.documentElement.scrollWidth, iw: window.innerWidth })`);
   check('mobile: no horizontal overflow on characters', !mob4.overflow, JSON.stringify(mob4));

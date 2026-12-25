@@ -2117,5 +2117,518 @@
    "numLabel": "45",
    "words": 5459
   }
+ ],
+ "5": [
+  {
+   "page": 13,
+   "title": "Prologue",
+   "pov": "Prologue",
+   "numLabel": "P",
+   "words": 6062
+  },
+  {
+   "page": 26,
+   "title": "Tyrion",
+   "pov": "Tyrion Lannister",
+   "numLabel": "1",
+   "words": 6790
+  },
+  {
+   "page": 41,
+   "title": "Daenerys",
+   "pov": "Daenerys Targaryen",
+   "numLabel": "2",
+   "words": 6528
+  },
+  {
+   "page": 56,
+   "title": "Jon",
+   "pov": "Jon Snow",
+   "numLabel": "3",
+   "words": 5921
+  },
+  {
+   "page": 70,
+   "title": "Bran",
+   "pov": "Bran Stark",
+   "numLabel": "4",
+   "words": 4775
+  },
+  {
+   "page": 81,
+   "title": "Tyrion",
+   "pov": "Tyrion Lannister",
+   "numLabel": "5",
+   "words": 5338
+  },
+  {
+   "page": 93,
+   "title": "The Merchant's Man",
+   "pov": "Quentyn Martell",
+   "numLabel": "6",
+   "words": 5146
+  },
+  {
+   "page": 105,
+   "title": "Jon",
+   "pov": "Jon Snow",
+   "numLabel": "7",
+   "words": 7505
+  },
+  {
+   "page": 122,
+   "title": "Tyrion",
+   "pov": "Tyrion Lannister",
+   "numLabel": "8",
+   "words": 4367
+  },
+  {
+   "page": 132,
+   "title": "Davos",
+   "pov": "Davos Seaworth",
+   "numLabel": "9",
+   "words": 4762
+  },
+  {
+   "page": 142,
+   "title": "Jon",
+   "pov": "Jon Snow",
+   "numLabel": "10",
+   "words": 6164
+  },
+  {
+   "page": 155,
+   "title": "Daenerys",
+   "pov": "Daenerys Targaryen",
+   "numLabel": "11",
+   "words": 5795
+  },
+  {
+   "page": 168,
+   "title": "Reek",
+   "pov": "Theon Greyjoy",
+   "numLabel": "12",
+   "words": 3715
+  },
+  {
+   "page": 176,
+   "title": "Bran",
+   "pov": "Bran Stark",
+   "numLabel": "13",
+   "words": 4281
+  },
+  {
+   "page": 186,
+   "title": "Tyrion",
+   "pov": "Tyrion Lannister",
+   "numLabel": "14",
+   "words": 5632
+  },
+  {
+   "page": 199,
+   "title": "Davos",
+   "pov": "Davos Seaworth",
+   "numLabel": "15",
+   "words": 4787
+  },
+  {
+   "page": 210,
+   "title": "Daenerys",
+   "pov": "Daenerys Targaryen",
+   "numLabel": "16",
+   "words": 6495
+  },
+  {
+   "page": 225,
+   "title": "Jon",
+   "pov": "Jon Snow",
+   "numLabel": "17",
+   "words": 5914
+  },
+  {
+   "page": 239,
+   "title": "Tyrion",
+   "pov": "Tyrion Lannister",
+   "numLabel": "18",
+   "words": 4743
+  },
+  {
+   "page": 250,
+   "title": "Davos",
+   "pov": "Davos Seaworth",
+   "numLabel": "19",
+   "words": 4330
+  },
+  {
+   "page": 260,
+   "title": "Reek",
+   "pov": "Theon Greyjoy",
+   "numLabel": "20",
+   "words": 6268
+  },
+  {
+   "page": 274,
+   "title": "Jon",
+   "pov": "Jon Snow",
+   "numLabel": "21",
+   "words": 3956
+  },
+  {
+   "page": 283,
+   "title": "Tyrion",
+   "pov": "Tyrion Lannister",
+   "numLabel": "22",
+   "words": 7371
+  },
+  {
+   "page": 299,
+   "title": "Daenerys",
+   "pov": "Daenerys Targaryen",
+   "numLabel": "23",
+   "words": 5511
+  },
+  {
+   "page": 311,
+   "title": "The Lost Lord",
+   "pov": "Jon Connington",
+   "numLabel": "24",
+   "words": 5907
+  },
+  {
+   "page": 324,
+   "title": "The Windblown",
+   "pov": "Quentyn Martell",
+   "numLabel": "25",
+   "words": 5335
+  },
+  {
+   "page": 336,
+   "title": "The Wayward Bride",
+   "pov": "Asha Greyjoy",
+   "numLabel": "26",
+   "words": 8466
+  },
+  {
+   "page": 354,
+   "title": "Tyrion",
+   "pov": "Tyrion Lannister",
+   "numLabel": "27",
+   "words": 9380
+  },
+  {
+   "page": 375,
+   "title": "Jon",
+   "pov": "Jon Snow",
+   "numLabel": "28",
+   "words": 4166
+  },
+  {
+   "page": 384,
+   "title": "Davos",
+   "pov": "Davos Seaworth",
+   "numLabel": "29",
+   "words": 5741
+  },
+  {
+   "page": 396,
+   "title": "Daenerys",
+   "pov": "Daenerys Targaryen",
+   "numLabel": "30",
+   "words": 4806
+  },
+  {
+   "page": 407,
+   "title": "Melisandre",
+   "pov": "Melisandre",
+   "numLabel": "31",
+   "words": 5693
+  },
+  {
+   "page": 420,
+   "title": "Reek",
+   "pov": "Theon Greyjoy",
+   "numLabel": "32",
+   "words": 6043
+  },
+  {
+   "page": 434,
+   "title": "Tyrion",
+   "pov": "Tyrion Lannister",
+   "numLabel": "33",
+   "words": 6026
+  },
+  {
+   "page": 447,
+   "title": "Bran",
+   "pov": "Bran Stark",
+   "numLabel": "34",
+   "words": 6061
+  },
+  {
+   "page": 460,
+   "title": "Jon",
+   "pov": "Jon Snow",
+   "numLabel": "35",
+   "words": 5408
+  },
+  {
+   "page": 472,
+   "title": "Daenerys",
+   "pov": "Daenerys Targaryen",
+   "numLabel": "36",
+   "words": 4703
+  },
+  {
+   "page": 483,
+   "title": "The Prince of Winterfell",
+   "pov": "Theon Greyjoy",
+   "numLabel": "37",
+   "words": 7466
+  },
+  {
+   "page": 499,
+   "title": "The Watcher",
+   "pov": "Areo Hotah",
+   "numLabel": "38",
+   "words": 6074
+  },
+  {
+   "page": 512,
+   "title": "Jon",
+   "pov": "Jon Snow",
+   "numLabel": "39",
+   "words": 3961
+  },
+  {
+   "page": 521,
+   "title": "Tyrion",
+   "pov": "Tyrion Lannister",
+   "numLabel": "40",
+   "words": 5322
+  },
+  {
+   "page": 533,
+   "title": "The Turncloak",
+   "pov": "Theon Greyjoy",
+   "numLabel": "41",
+   "words": 5642
+  },
+  {
+   "page": 546,
+   "title": "The King's Prize",
+   "pov": "Asha Greyjoy",
+   "numLabel": "42",
+   "words": 6345
+  },
+  {
+   "page": 560,
+   "title": "Daenerys",
+   "pov": "Daenerys Targaryen",
+   "numLabel": "43",
+   "words": 6285
+  },
+  {
+   "page": 574,
+   "title": "Jon",
+   "pov": "Jon Snow",
+   "numLabel": "44",
+   "words": 5801
+  },
+  {
+   "page": 587,
+   "title": "The Blind Girl",
+   "pov": "Arya Stark",
+   "numLabel": "45",
+   "words": 5513
+  },
+  {
+   "page": 599,
+   "title": "A Ghost in Winterfell",
+   "pov": "Theon Greyjoy",
+   "numLabel": "46",
+   "words": 5394
+  },
+  {
+   "page": 611,
+   "title": "Tyrion",
+   "pov": "Tyrion Lannister",
+   "numLabel": "47",
+   "words": 6075
+  },
+  {
+   "page": 625,
+   "title": "Jaime",
+   "pov": "Jaime Lannister",
+   "numLabel": "48",
+   "words": 6080
+  },
+  {
+   "page": 639,
+   "title": "Jon",
+   "pov": "Jon Snow",
+   "numLabel": "49",
+   "words": 5828
+  },
+  {
+   "page": 652,
+   "title": "Daenerys",
+   "pov": "Daenerys Targaryen",
+   "numLabel": "50",
+   "words": 5038
+  },
+  {
+   "page": 664,
+   "title": "Theon",
+   "pov": "Theon Greyjoy",
+   "numLabel": "51",
+   "words": 6302
+  },
+  {
+   "page": 678,
+   "title": "Daenerys",
+   "pov": "Daenerys Targaryen",
+   "numLabel": "52",
+   "words": 5610
+  },
+  {
+   "page": 691,
+   "title": "Jon",
+   "pov": "Jon Snow",
+   "numLabel": "53",
+   "words": 7017
+  },
+  {
+   "page": 707,
+   "title": "Cersei",
+   "pov": "Cersei Lannister",
+   "numLabel": "54",
+   "words": 5719
+  },
+  {
+   "page": 720,
+   "title": "The Queensguard",
+   "pov": "Barristan Selmy",
+   "numLabel": "55",
+   "words": 4716
+  },
+  {
+   "page": 731,
+   "title": "The Iron Suitor",
+   "pov": "Victarion Greyjoy",
+   "numLabel": "56",
+   "words": 5730
+  },
+  {
+   "page": 743,
+   "title": "Tyrion",
+   "pov": "Tyrion Lannister",
+   "numLabel": "57",
+   "words": 6602
+  },
+  {
+   "page": 758,
+   "title": "Jon",
+   "pov": "Jon Snow",
+   "numLabel": "58",
+   "words": 6016
+  },
+  {
+   "page": 772,
+   "title": "The Discarded Knight",
+   "pov": "Barristan Selmy",
+   "numLabel": "59",
+   "words": 4078
+  },
+  {
+   "page": 782,
+   "title": "The Spurned Suitor",
+   "pov": "Quentyn Martell",
+   "numLabel": "60",
+   "words": 3204
+  },
+  {
+   "page": 790,
+   "title": "The Griffin Reborn",
+   "pov": "Jon Connington",
+   "numLabel": "61",
+   "words": 5472
+  },
+  {
+   "page": 802,
+   "title": "The Sacrifice",
+   "pov": "Asha Greyjoy",
+   "numLabel": "62",
+   "words": 5828
+  },
+  {
+   "page": 815,
+   "title": "Victarion",
+   "pov": "Victarion Greyjoy",
+   "numLabel": "63",
+   "words": 3680
+  },
+  {
+   "page": 823,
+   "title": "The Ugly Little Girl",
+   "pov": "Arya Stark",
+   "numLabel": "64",
+   "words": 5748
+  },
+  {
+   "page": 836,
+   "title": "Cersei",
+   "pov": "Cersei Lannister",
+   "numLabel": "65",
+   "words": 5603
+  },
+  {
+   "page": 848,
+   "title": "Tyrion",
+   "pov": "Tyrion Lannister",
+   "numLabel": "66",
+   "words": 5012
+  },
+  {
+   "page": 860,
+   "title": "The Kingbreaker",
+   "pov": "Barristan Selmy",
+   "numLabel": "67",
+   "words": 6429
+  },
+  {
+   "page": 875,
+   "title": "The Dragontamer",
+   "pov": "Quentyn Martell",
+   "numLabel": "68",
+   "words": 4922
+  },
+  {
+   "page": 886,
+   "title": "Jon",
+   "pov": "Jon Snow",
+   "numLabel": "69",
+   "words": 6185
+  },
+  {
+   "page": 900,
+   "title": "The Queen's Hand",
+   "pov": "Barristan Selmy",
+   "numLabel": "70",
+   "words": 6418
+  },
+  {
+   "page": 915,
+   "title": "Daenerys",
+   "pov": "Daenerys Targaryen",
+   "numLabel": "71",
+   "words": 6752
+  },
+  {
+   "page": 929,
+   "title": "Epilogue",
+   "pov": "Epilogue",
+   "numLabel": "E",
+   "words": 6889
+  }
  ]
 }

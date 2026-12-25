@@ -151,7 +151,7 @@ function bookInfobox(r, ctx) {
     fact('Published', String(b.year)),
     fact('In-world era', esc(b.era)),
     fact('Series', `A Song of Ice and Fire · Book ${b.order} of 5`),
-    ...(st ? [fact('Length', `${fmt(st.count)} entries · ${fmt(st.words)} words`)] : [fact('Chapter table', 'Not included — overview only')]),
+    ...(st ? [fact('Length', `${fmt(st.count)} entries · ${fmt(st.words)} words`)] : [fact('Chapter table', 'Not included')]),
     ...(b.facts || []).map(([k, v]) => fact(k, ctx.inline(v, ROOT, b.slug))),
   ].join('');
   return `<div class="infobox infobox-book" style="--bc:${accent}">
@@ -170,18 +170,7 @@ function bookInfobox(r, ctx) {
 function chapterSection(r, ctx) {
   const book = r.item;
   const chapters = ctx.chapterByBook[book.slug];
-  if (!chapters) {
-    const links = ctx.books.filter(b => ctx.chapterByBook[b.slug]).map(b => `<a class="pill-link" href="${ROOT}pages/${b.slug}.html"><span>${esc(b.acronym)}</span> ${esc(b.title)}</a>`).join('');
-    return `<section class="article-section chapter-block" id="chapters">
-  <h2><span class="h-mark" aria-hidden="true">◆</span>Chapters &amp; POVs</h2>
-  <div class="chapter-note">
-    <h3>Overview only</h3>
-    <p><em>A Dance with Dragons</em> is covered here by an overview rather than a chapter-by-chapter table. The novel runs in parallel with <a href="${ROOT}pages/book-feast-for-crows.html">A Feast for Crows</a> and carries the story north to the Wall and east to Meereen.</p>
-    <p>Chapter guides and POV statistics are included for the first four novels:</p>
-    <div class="chapter-note-links">${links}</div>
-  </div>
-</section>`;
-  }
+  if (!chapters) return '';
 
   const map = new Map();
   for (const ch of chapters) {
@@ -210,7 +199,7 @@ function chapterSection(r, ctx) {
 
   return `<section class="article-section chapter-block" id="chapters">
   <h2><span class="h-mark" aria-hidden="true">◆</span>Chapters &amp; POVs</h2>
-  <p class="chapter-intro">How <em>${esc(book.title)}</em> is structured, drawn from the ebook edition: <strong>${chapters.length} entries</strong> and <strong>${fmt(totalWords)} words</strong> in all.</p>
+  <p class="chapter-intro">How <em>${esc(book.title)}</em> is structured, drawn from the digital edition: <strong>${chapters.length} entries</strong> and <strong>${fmt(totalWords)} words</strong> in all.</p>
   <div class="pov-panel">
     <div class="pov-panel-head"><h3 class="subhead">Points of view</h3><span class="pov-total">${rows.length} POVs · ${fmt(totalWords)} words</span></div>
     <div class="pov-list">${povRows}</div>
@@ -226,7 +215,7 @@ function chapterSection(r, ctx) {
       </table>
     </div>
   </details>
-  <p class="chapter-footnote">${iconSvg('scroll')}<span>Counts come from the ebook edition of this novel and are approximate; they include the prologue${chapters.some(c => c.pov === 'Epilogue') ? ' and epilogue' : ''}.</span></p>
+  <p class="chapter-footnote">${iconSvg('scroll')}<span>Counts come from the digital edition of this novel and are approximate; they include the prologue${chapters.some(c => c.pov === 'Epilogue') ? ' and epilogue' : ''}.</span></p>
 </section>`;
 }
 

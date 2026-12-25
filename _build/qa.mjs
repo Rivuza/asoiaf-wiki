@@ -79,6 +79,14 @@ for (const k of Object.keys(cd)) {
   const rows = cd[k];
   sums[k] = { rows: rows.length, words: rows.reduce((s, r) => s + r.words, 0), povs: new Set(rows.map(r => r.pov)).size };
 }
+for (const k of ['1', '2', '3', '4', '5']) {
+  if (!sums[k]) { warn(`chapter-data missing book ${k}`); continue; }
+  if (sums[k].rows < 40) warn(`chapter-data book ${k}: only ${sums[k].rows} entries`);
+  if (sums[k].words < 200000) warn(`chapter-data book ${k}: only ${sums[k].words} words`);
+  for (const row of cd[k]) {
+    if (!row.title || !row.pov || !row.numLabel || !(row.words > 0)) warn(`chapter-data book ${k}: malformed row ${JSON.stringify(row)}`);
+  }
+}
 
 // CSS checks
 const css = fs.readFileSync(path.join(SITE, 'assets/css/style.css'), 'utf8');

@@ -87,6 +87,9 @@ try {
   await goto('pages/book-storm-of-swords.html');
   check('live chrome: Storm of Swords chapter table + POV bars', (await evaluate(`document.querySelectorAll('.chapter-details tbody tr').length === 82 && document.querySelectorAll('.pov-row').length === 12`)));
   check('live chrome: no errors on book page', errorsSince(0).length === 0, errorsSince(0).join(' | '));
+  await goto('pages/book-dance-with-dragons.html');
+  check('live chrome: Dance with Dragons chapter table + POV bars', (await evaluate(`document.querySelectorAll('.chapter-details tbody tr').length === 73 && document.querySelectorAll('.pov-row').length === 18 && !document.querySelector('.chapter-note')`)));
+  check('live chrome: no errors on ADWD page', errorsSince(0).length === 0, errorsSince(0).join(' | '));
   await goto('places.html');
   await evaluate(`document.querySelector('.map-card .map-open').click()`); await sleep(400);
   const lb = await evaluate(`({ hidden: document.getElementById('lightbox').hidden, complete: document.getElementById('lightbox-img').complete, nw: document.getElementById('lightbox-img').naturalWidth, src: document.getElementById('lightbox-img').getAttribute('src') })`);

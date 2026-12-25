@@ -95,6 +95,7 @@ const chapterByBook = {
   'book-clash-of-kings': chapterData['2'],
   'book-storm-of-swords': chapterData['3'],
   'book-feast-for-crows': chapterData['4'],
+  'book-dance-with-dragons': chapterData['5'],
 };
 
 function bookStats(book) {

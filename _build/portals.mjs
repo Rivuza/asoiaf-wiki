@@ -322,7 +322,7 @@ function bookCard(ctx, b) {
   const accent = bookAccents[b.slug];
   const stats = st
     ? `<span class="stat-chip"><strong>${st.count}</strong> chapters</span><span class="stat-chip"><strong>${st.povCount}</strong> POVs</span><span class="stat-chip"><strong>${fmt(st.words)}</strong> words</span>`
-    : `<span class="stat-chip"><strong>Overview</strong> only</span><span class="stat-chip">Chapter table not included</span>`;
+    : `<span class="stat-chip"><strong>Overview</strong> only</span><span class="stat-chip">Chapter table not included</span>`; // reserved for books added later
   return `<article class="book-card" id="${b.slug}" style="--bc:${accent};--bc-soft:${hexA(accent, 0.14)};--accent:${accent}">
   <div class="book-card-plate">
     <span class="book-order">Book ${b.order}</span>
@@ -342,10 +342,11 @@ function bookCard(ctx, b) {
 }
 
 export function renderBooksPortal(ctx) {
+  const totalWords = Object.values(ctx.chapterData).flat().reduce((s, ch) => s + ch.words, 0);
   const head = pageHead({
     kicker: 'Five novels, one unfinished song', title: 'The Books', icon: 'scroll', accent: '#b58a4e',
-    lead: 'Five novels published between 1996 and 2011, with a sixth still awaited. Each guide covers what happens in the book and why it matters — and for the first four, a chapter-by-chapter table and POV breakdown come with it.',
-    chips: [`5 published novels`, '1996 – 2011', '1.32 million words in books 1–4'],
+    lead: 'Five novels published between 1996 and 2011, with a sixth still awaited. Each guide covers what happens in the book and why it matters — and every one comes with a chapter-by-chapter table and POV breakdown.',
+    chips: [`5 published novels`, '1996 – 2011', `${(totalWords / 1e6).toFixed(2)} million words across all five`],
   });
   const order = books.map(b => `<a class="order-step" href="#${b.slug}" style="--bc:${bookAccents[b.slug]}"><span class="order-n">${b.order}</span><span class="order-text"><strong>${esc(b.title)}</strong><small>${b.year}</small></span></a><span class="order-arrow" aria-hidden="true">${ui.arrow}</span>`).join('');
   const future = `<span class="order-step is-future"><span class="order-n">6</span><span class="order-text"><strong>The Winds of Winter</strong><small>awaited</small></span></span>`;
@@ -357,12 +358,12 @@ export function renderBooksPortal(ctx) {
     ${sectionHead('Reading order', 'From Summerhall to Meereen', 'The novels should be read in publication order; A Feast for Crows and A Dance with Dragons run in parallel and can be read either way round, though publication order is shown here.')}
     <div class="order-strip" aria-label="Publication order">${order}${future}</div>
     <div class="book-shelf">${cards}</div>
-    <p class="table-note">${iconSvg('scroll')}<span>Chapter counts, POV breakdowns and word counts come from the ebook editions of <em>A Game of Thrones</em> through <em>A Feast for Crows</em> and are approximate; they include prologues and epilogues. <em>A Dance with Dragons</em> is covered by an overview only.</span></p>
+    <p class="table-note">${iconSvg('scroll')}<span>Chapter counts, POV breakdowns and word counts come from the digital editions of all five novels and are approximate; they include prologues and epilogues. <em>A Dance with Dragons</em> is counted from its PDF edition.</span></p>
   </div>
 </section>`;
 
   return basePage({
-    root: '', title: 'The Books', desc: 'A reading guide to the five published novels of A Song of Ice and Fire, with chapter tables and POV statistics for the first four.', bodyClass: 'page-books', active: 'books', content,
+    root: '', title: 'The Books', desc: 'A reading guide to the five published novels of A Song of Ice and Fire, with chapter tables and POV statistics for all five.', bodyClass: 'page-books', active: 'books', content,
   });
 }
 

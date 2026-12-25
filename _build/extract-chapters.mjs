@@ -1,4 +1,5 @@
-// Extracts the chapter structure of the four novels in the local library.
+// Extracts the chapter structure of the first four novels from their TXT editions in the local library.
+// Book 5 (ADWD) is extracted from its PDF by extract-adwd.py and its entry here is preserved on rebuild.
 // Output: chapter-data.json next to this script
 import fs from 'node:fs';
 import path from 'node:path';
@@ -107,4 +108,8 @@ for (const [n, rel] of Object.entries(files)) {
   console.log(`\nBook ${n}: ${heads.length} chapters; total words ${total}`);
   console.log(heads.map(h => `${h.numLabel}:${h.title}${h.pov !== h.title ? '(' + h.pov + ')' : ''}[${h.words}]`).join(' | '));
 }
-fs.writeFileSync(path.join(import.meta.dirname, 'chapter-data.json'), JSON.stringify(out, null, 1));
+const outFile = path.join(import.meta.dirname, 'chapter-data.json');
+let existing = {};
+try { existing = JSON.parse(fs.readFileSync(outFile, 'utf8')); } catch {}
+if (existing['5']) out['5'] = existing['5'];
+fs.writeFileSync(outFile, JSON.stringify(out, null, 1));

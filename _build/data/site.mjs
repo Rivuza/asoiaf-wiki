@@ -29,7 +29,7 @@ export const portals = [
   {
     key: 'books', href: 'books.html', label: 'Books', nav: 'Books', title: 'The Books',
     kicker: 'Five novels, one unfinished song', icon: 'scroll', accent: '#b58a4e', count: '5 novels', cta: 'Open the reading guide',
-    blurb: 'A guide to the five published novels, from A Game of Thrones (1996) to A Dance with Dragons (2011), with chapter tables for the first four.',
+    blurb: 'A guide to the five published novels, from A Game of Thrones (1996) to A Dance with Dragons (2011), with chapter tables and POV breakdowns for all five.',
   },
   {
     key: 'history', href: 'history.html', label: 'History', nav: 'History', title: 'History of the Seven Kingdoms',
@@ -66,7 +66,7 @@ export const home = {
   ],
   shelfKicker: 'The saga',
   shelfTitle: 'Five books, one unfinished song',
-  shelfNote: 'A Game of Thrones (1996) to A Dance with Dragons (2011). The sixth volume, The Winds of Winter, is still awaited; the fifth book is covered by an overview rather than a chapter table here.',
+  shelfNote: 'A Game of Thrones (1996) to A Dance with Dragons (2011). The sixth volume, The Winds of Winter, is still awaited; all five published novels include chapter tables and POV breakdowns here.',
 };
 
 // Character categories, in display order, with a heraldic accent colour.

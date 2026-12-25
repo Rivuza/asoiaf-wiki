@@ -9,7 +9,7 @@ An unofficial, offline-first fan wiki for George R. R. Martin's *A Song of Ice a
 - Static generated HTML — no runtime frameworks, no network requests, works from `file://`
 - Dark theme by default with a persisted light theme toggle
 - Instant client-side search (`Ctrl/Cmd+K` or `/`) over a prebuilt index
-- Filterable house and character directories, map gallery with lightbox, chapter and POV tables for the first four novels
+- Filterable house and character directories, map gallery with lightbox, chapter and POV tables for all five novels
 - Self-contained assets: local fonts (Cinzel, Lora, Inter — SIL OFL 1.1) and original house crest SVGs built from game-icons.net icons (CC BY 3.0)
 
 ## Structure
@@ -28,6 +28,8 @@ node _build/build.mjs
 node _build/check-data.mjs
 node _build/qa.mjs
 ```
+
+The chapter table for *A Dance with Dragons* is extracted from its PDF in the local ebook library by `python _build/extract-adwd.py` (requires `pdfplumber`); `_build/extract-chapters.mjs` handles the TXT editions of books 1–4 and preserves the book 5 entry when re-run.
 
 ## Credits & disclaimer
 
