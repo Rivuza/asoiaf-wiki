@@ -4,7 +4,7 @@ export const site = {
   name: 'A Song of Ice and Fire Wiki',
   shortName: 'ASOIAF Wiki',
   tagline: 'The Wiki of Westeros & Essos',
-  description: 'An unofficial, offline fan wiki for A Song of Ice and Fire: houses, characters, places, histories, lore and the five published novels, with maps and search.',
+  description: 'An unofficial, self-contained fan wiki for A Song of Ice and Fire: houses, characters, places, histories, lore and the five published novels, with original schematic maps and search.',
   footerNote: 'An unofficial, non-commercial fan wiki. A Song of Ice and Fire and its characters and places are © George R. R. Martin. Not affiliated with the author, his publishers or HBO.',
 };
 
@@ -23,7 +23,7 @@ export const portals = [
   {
     key: 'places', href: 'places.html', label: 'Places & Maps', nav: 'Places', title: 'Places of the Seven Kingdoms',
     kicker: 'Castles, cities & far shores', icon: 'tower', accent: '#6f9fc4', count: '13 places · 4 maps', cta: 'Explore the realm',
-    blurb: 'From the frozen Wall to the pyramids of Meereen, with four maps from the novels to pore over in full.',
+    blurb: 'From the frozen Wall to the pyramids of Meereen, with four original schematic maps drawn for this wiki to pore over in full.',
   },
   {
     key: 'books', href: 'books.html', label: 'Books', nav: 'Books', title: 'The Books',
@@ -33,7 +33,7 @@ export const portals = [
   {
     key: 'history', href: 'history.html', label: 'History', nav: 'History', title: 'History of the Seven Kingdoms',
     kicker: 'Wars, conquests & cataclysms', icon: 'flame', accent: '#b8724a', count: '5 turning points', cta: 'Read the histories',
-    blurb: 'The Doom of Valyria, Aegon’s Conquest, the Dance of the Dragons and the wars that broke the realm — the past every player remembers.',
+    blurb: 'The Doom of Valyria, Aegon’s Conquest, the Dance of the Dragons and the wars that broke the realm — the past that still shapes the present.',
   },
   {
     key: 'lore', href: 'lore.html', label: 'Lore', nav: 'Lore', title: 'Lore & Legends',
@@ -117,27 +117,27 @@ export const bookAccents = {
   'book-dance-with-dragons': '#b5643c',
 };
 
-// The four maps from the novels, shown on the Places portal.
+// The four original schematic maps drawn for this wiki, shown on the Places portal.
 export const mapGallery = [
   {
-    key: 'the-north', file: 'the-north.png', title: 'The North',
-    caption: 'The North, from A Game of Thrones',
-    alt: 'Map of the North showing Winterfell, the Wall and the lands beyond',
+    key: 'the-north', file: 'the-north.svg', title: 'The North',
+    caption: 'Original schematic map of the North',
+    alt: 'Schematic map of the North showing Winterfell, the Wall and the lands beyond',
   },
   {
-    key: 'the-south', file: 'the-south.png', title: 'The South',
-    caption: 'The South, from A Game of Thrones',
-    alt: 'Map of the South showing King’s Landing, the Reach, Dorne and the western coast',
+    key: 'the-south', file: 'the-south.svg', title: 'The South',
+    caption: 'Original schematic map of the South',
+    alt: 'Schematic map of the South showing King’s Landing, the Reach, Dorne and the western coast',
   },
   {
-    key: 'beyond-the-wall', file: 'beyond-the-wall.png', title: 'Beyond the Wall',
-    caption: 'The Lands Beyond the Wall, from A Storm of Swords',
-    alt: 'Map of the lands beyond the Wall showing the Haunted Forest, the Frostfangs and the Frozen Shore',
+    key: 'beyond-the-wall', file: 'beyond-the-wall.svg', title: 'Beyond the Wall',
+    caption: 'Original schematic map of the lands beyond the Wall',
+    alt: 'Schematic map of the lands beyond the Wall showing the Haunted Forest, the Frostfangs and the Frozen Shore',
   },
   {
-    key: 'summer-sea', file: 'summer-sea.png', title: 'The Lands of the Summer Sea',
-    caption: 'The Lands of the Summer Sea, from A Storm of Swords',
-    alt: 'Map of the Summer Sea and Essos showing Braavos, Slaver’s Bay and the cities of the east',
+    key: 'summer-sea', file: 'summer-sea.svg', title: 'The Lands of the Summer Sea',
+    caption: 'Original schematic map of the Summer Sea',
+    alt: 'Schematic map of the Summer Sea and Essos showing Braavos, Slaver’s Bay and the cities of the east',
   },
 ];
 
@@ -167,5 +167,5 @@ export const tierLabels = {
 export const credits = [
   { icon: 'shield', label: 'Icons', text: 'Icons by game-icons.net contributors', link: 'https://game-icons.net', linkText: 'CC BY 3.0', href: 'https://creativecommons.org/licenses/by/3.0/' },
   { icon: 'scroll', label: 'Fonts', text: 'Cinzel, Lora & Inter', link: 'https://openfontlicense.org', linkText: 'SIL OFL 1.1' },
-  { icon: 'tower', label: 'Maps', text: 'Reproduced from the ebook editions of the novels' },
+  { icon: 'tower', label: 'Maps', text: 'Original schematic maps drawn for this wiki — not from the novels' },
 ];

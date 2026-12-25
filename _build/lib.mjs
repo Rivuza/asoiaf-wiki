@@ -252,7 +252,7 @@ export function siteFooter(root) {
     <div class="footer-col"><h4>Portals</h4><ul>${portalLinks}</ul></div>
     <div class="footer-col footer-credits"><h4>Credits</h4><ul>${creditItems}</ul></div>
   </div>
-  <div class="wrap footer-bottom"><span>Unofficial fan wiki · no accounts, no tracking · works offline</span><span class="footer-motto">“Words are wind.”</span></div>
+  <div class="wrap footer-bottom"><span>Unofficial fan wiki · no accounts, no tracking · works offline from a saved copy</span><span class="footer-motto">“Words are wind.”</span></div>
 </footer>`;
 }
 

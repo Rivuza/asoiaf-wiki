@@ -4,7 +4,7 @@ export const places = [
   {
     slug: 'winterfell', name: 'Winterfell', epithet: 'The ancient seat of House Stark, heart of the North', type: 'Castle', region: 'The North',
     ruler: 'House Bolton (occupied); House Stark (historic)', allegiance: '[[house-stark|House Stark]], [[house-bolton|House Bolton]] (currently)', founded: 'Age of Heroes, by Bran the Builder',
-    map: 'the-north', mapCaption: 'The North, from A Game of Thrones',
+    map: 'the-north', mapCaption: 'Original schematic map of the North',
     summary: 'The thousand-year-old castle at the heart of the North: seat of House Stark, the warmest place in a cold land, and the prize every northern claimant must hold.',
     sections: [
       { h: 'The castle of the Kings of Winter', p: [
@@ -21,7 +21,7 @@ export const places = [
   {
     slug: 'the-wall', name: 'The Wall', epithet: 'The shield that guards the realms of men', type: 'Fortification', region: 'The North',
     ruler: 'The Night’s Watch', allegiance: '[[nights-watch|The Night’s Watch]]', founded: 'Age of Heroes, after the Long Night',
-    map: 'the-north', mapCaption: 'The North, from A Game of Thrones',
+    map: 'the-north', mapCaption: 'Original schematic map of the North',
     summary: 'A colossal barrier of ice stretching three hundred miles across the northern edge of the Seven Kingdoms: seven hundred feet high, raised by Bran the Builder and held by the Night’s Watch against the dark beyond.',
     sections: [
       { h: 'Ice and stone and old magic', p: [
@@ -38,7 +38,7 @@ export const places = [
   {
     slug: 'beyond-the-wall', name: 'Beyond the Wall', epithet: 'The Haunted Forest, the Frostfangs and the lands of the free folk', type: 'Wilderness', region: 'The far North',
     ruler: 'The free folk (various clans)', allegiance: 'Free folk; the Others', founded: 'Ancient',
-    map: 'beyond-the-wall', mapCaption: 'The Land Beyond the Wall, from A Storm of Swords',
+    map: 'beyond-the-wall', mapCaption: 'Original schematic map of the lands beyond the Wall',
     summary: 'The vast, frozen country north of the Wall: home to the free folk, the giants and the children of the forest, and now the hunting ground of the Others and their wights.',
     sections: [
       { h: 'The lands of the free folk', p: [
@@ -55,7 +55,7 @@ export const places = [
   {
     slug: 'kings-landing', name: 'King’s Landing', epithet: 'The capital of the Seven Kingdoms', type: 'City', region: 'The Crownlands',
     ruler: 'King Tommen Baratheon and Queen Regent Cersei Lannister', allegiance: 'The Iron Throne', founded: 'By Aegon the Conqueror, at the site of his landing',
-    map: 'the-south', mapCaption: 'The South, from A Game of Thrones',
+    map: 'the-south', mapCaption: 'Original schematic map of the South',
     summary: 'The crowded, stinking, magnificent capital of the Seven Kingdoms: seat of the Iron Throne, the Red Keep, the Great Sept of Baelor and a million schemes.',
     sections: [
       { h: 'The city on the Blackwater', p: [
@@ -72,7 +72,7 @@ export const places = [
   {
     slug: 'casterly-rock', name: 'Casterly Rock', epithet: 'The seat of House Lannister', type: 'Castle', region: 'The Westerlands',
     ruler: 'House Lannister', allegiance: '[[house-lannister|House Lannister]]', founded: 'Age of Heroes, by Lann the Clever (legend)',
-    map: 'the-south', mapCaption: 'The South, from A Game of Thrones',
+    map: 'the-south', mapCaption: 'Original schematic map of the South',
     summary: 'The great fortress of the Westerlands, carved into a mountain above the sea and built over gold mines that have made House Lannister the richest family in Westeros.',
     sections: [
       { h: 'The Rock and the gold', p: [
@@ -89,7 +89,7 @@ export const places = [
   {
     slug: 'riverrun', name: 'Riverrun', epithet: 'The seat of House Tully', type: 'Castle', region: 'The Riverlands',
     ruler: 'Emmon Frey (installed by the Iron Throne); House Tully (historic)', allegiance: '[[house-tully|House Tully]], [[house-frey|House Frey]] (currently)', founded: 'Age of Heroes',
-    map: 'the-south', mapCaption: 'The South, from A Game of Thrones',
+    map: 'the-south', mapCaption: 'Original schematic map of the South',
     summary: 'A red sandstone castle set where the Tumblestone flows into the Red Fork, able to flood its own walls to become an island — and the heart of the riverlands that every war tramples.',
     sections: [
       { h: 'The castle on the fork', p: [
@@ -106,7 +106,7 @@ export const places = [
   {
     slug: 'the-eyrie', name: 'The Eyrie', epithet: 'The seat of House Arryn, the mountain castle of the Vale', type: 'Castle', region: 'The Vale of Arryn',
     ruler: 'Robert Arryn, with Petyr Baelish as Lord Protector', allegiance: '[[house-arryn|House Arryn]]', founded: 'Age of Heroes (as a seat of the Mountain Kings)',
-    map: 'the-south', mapCaption: 'The South, from A Game of Thrones',
+    map: 'the-south', mapCaption: 'Original schematic map of the South',
     summary: 'A small, elegant castle perched high on the Giant’s Lance, reached only by a treacherous mountain path and three waycastles: considered impregnable, and cold enough to be abandoned in winter.',
     sections: [
       { h: 'The castle in the sky', p: [
@@ -123,7 +123,7 @@ export const places = [
   {
     slug: 'highgarden', name: 'Highgarden', epithet: 'The seat of House Tyrell, rose of the Reach', type: 'Castle', region: 'The Reach',
     ruler: 'House Tyrell', allegiance: '[[house-tyrell|House Tyrell]]', founded: 'Age of Heroes (as a seat of the Gardener Kings)',
-    map: 'the-south', mapCaption: 'The South, from A Game of Thrones',
+    map: 'the-south', mapCaption: 'Original schematic map of the South',
     summary: 'The graceful castle of House Tyrell on the River Mander, set among gardens and roses: the most beautiful seat in the Seven Kingdoms and the heart of its richest region.',
     sections: [
       { h: 'The rose of the Reach', p: [
@@ -140,7 +140,7 @@ export const places = [
   {
     slug: 'sunspear', name: 'Sunspear', epithet: 'The seat of House Martell, capital of Dorne', type: 'City', region: 'Dorne',
     ruler: 'Prince Doran Martell', allegiance: '[[house-martell|House Martell]]', founded: 'Age of Heroes (Old Palace); Nymeria’s coming',
-    map: 'the-south', mapCaption: 'The South, from A Game of Thrones',
+    map: 'the-south', mapCaption: 'Original schematic map of the South',
     summary: 'The sun-baked capital of Dorne, where the Old Palace and the Sandship guard the shadow city: seat of the Martells and of a vengeance that has waited seventeen years.',
     sections: [
       { h: 'The Old Palace and the shadow city', p: [
@@ -157,7 +157,7 @@ export const places = [
   {
     slug: 'dragonstone', name: 'Dragonstone', epithet: 'The ancient seat of House Targaryen', type: 'Castle', region: 'The Narrow Sea',
     ruler: 'Stannis Baratheon (historic); held for the Iron Throne after its fall', allegiance: '[[house-targaryen|House Targaryen]] (historic), [[house-baratheon|House Baratheon]]', founded: 'Valyrian, before the Doom',
-    map: 'the-south', mapCaption: 'The South, from A Game of Thrones',
+    map: 'the-south', mapCaption: 'Original schematic map of the South',
     summary: 'A volcanic island fortress at the mouth of the Blackwater, carved with dragons and gargoyles and sea monsters: the last Valyrian seat in Westeros and the place where Daenerys was born.',
     sections: [
       { h: 'The island of dragons', p: [
@@ -174,7 +174,7 @@ export const places = [
   {
     slug: 'oldtown', name: 'Oldtown', epithet: 'The oldest city in Westeros, home of the Citadel', type: 'City', region: 'The Reach',
     ruler: 'House Hightower', allegiance: '[[house-hightower|House Hightower]]', founded: 'Age of Heroes (as ancient trade city)',
-    map: 'the-south', mapCaption: 'The South, from A Game of Thrones',
+    map: 'the-south', mapCaption: 'Original schematic map of the South',
     summary: 'The ancient, elegant port city at the mouth of the Honeywine: second only to King’s Landing in size, crowned by the Hightower and home to the maesters of the Citadel.',
     sections: [
       { h: 'The Hightower and the Citadel', p: [
@@ -191,7 +191,7 @@ export const places = [
   {
     slug: 'braavos', name: 'Braavos', epithet: 'The Secret City, home of the Iron Bank and the House of Black and White', type: 'City', region: 'Essos (Free Cities)',
     ruler: 'The Sealord and the magisters', allegiance: 'The Free City of Braavos', founded: 'By escaped slaves, centuries before the Doom',
-    map: 'summer-sea', mapCaption: 'The Lands of the Summer Sea, from A Storm of Swords',
+    map: 'summer-sea', mapCaption: 'Original schematic map of the Summer Sea',
     summary: 'The richest and most powerful of the Free Cities, a city of canals and lagoons guarded by the colossal Titan, where the Iron Bank funds kings and the House of Black and White trains the Faceless Men.',
     sections: [
       { h: 'The city of a hundred isles', p: [
@@ -208,7 +208,7 @@ export const places = [
   {
     slug: 'meereen', name: 'Meereen', epithet: 'The Queen’s city of Slaver’s Bay', type: 'City', region: 'Slaver’s Bay, Essos',
     ruler: 'Queen Daenerys Targaryen, with Hizdahr zo Loraq as king', allegiance: '[[daenerys-targaryen|Daenerys Targaryen]]', founded: 'Ghiscari, rebuilt after Old Ghis fell',
-    map: 'summer-sea', mapCaption: 'The Lands of the Summer Sea, from A Storm of Swords',
+    map: 'summer-sea', mapCaption: 'Original schematic map of the Summer Sea',
     summary: 'The largest and most defiant of the slaver cities of Slaver’s Bay, whose Great Pyramid became the seat of Daenerys Targaryen and the proving ground of her rule.',
     sections: [
       { h: 'The city of the Great Pyramid', p: [

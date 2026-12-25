@@ -56,6 +56,14 @@ try {
   await send('Page.enable');
   await send('Runtime.enable');
   await send('Log.enable');
+  await send('Network.enable');
+  const netRequests = [];
+  const origOnMessage = ws.onmessage;
+  ws.onmessage = (ev) => {
+    const msg = JSON.parse(ev.data);
+    if (msg.method === 'Network.requestWillBeSent') netRequests.push(msg.params.request.url);
+    return origOnMessage(ev);
+  };
 
   async function setViewport(width, height, mobile = false) {
     await send('Emulation.setDeviceMetricsOverride', { width, height, deviceScaleFactor: 1, mobile });
@@ -145,6 +153,12 @@ try {
   await goto('pages/eddard-stark.html');
   const artBroken = await brokenImagesAfterScroll();
   check('article: all images load', artBroken.length === 0, artBroken.join(', '));
+  const edDepth = await evaluate(`({ rels: document.querySelectorAll('.rel-card').length, timeline: document.querySelectorAll('.char-timeline-item').length, appBooks: document.querySelectorAll('.appearance-book').length, appChips: document.querySelectorAll('.appearance-chip').length, toc: [...document.querySelectorAll('.toc-list a')].map(a => a.textContent.trim()), typo: /deaths of Jon Arryn/.test(document.body.innerText), heading: document.querySelector('.char-appearances h2')?.textContent.trim() })`);
+  check('character: Eddard has relationships, timeline & chapter references', edDepth.rels === 6 && edDepth.timeline === 5 && edDepth.appBooks === 1 && edDepth.appChips === 15 && edDepth.toc.some(t => /Relationships/.test(t)) && edDepth.toc.some(t => /Timeline/.test(t)) && edDepth.toc.some(t => /Chapter appearances/.test(t)) && !edDepth.typo && /Chapter appearances/.test(edDepth.heading || ''), JSON.stringify(edDepth));
+  await goto('pages/jon-snow.html');
+  const jonDepth = await evaluate(`({ books: document.querySelectorAll('.appearance-book').length, chips: document.querySelectorAll('.appearance-chip').length, titles: [...document.querySelectorAll('.appearance-book-head h3')].map(h => h.textContent.trim()) })`);
+  check('character: Jon Snow combines first-name and full-name POV chapters (42 across 4 books)', jonDepth.books === 4 && jonDepth.chips === 42, JSON.stringify(jonDepth));
+  await goto('pages/eddard-stark.html');
   await shot('cdp-article-character.png');
   check('article: no runtime errors', errorsSince(0).length === 0, errorsSince(0).join(' | '));
 
@@ -245,15 +259,15 @@ try {
   await evaluate(`document.querySelector('.map-card .map-open').click()`);
   await sleep(250);
   const lb1 = await evaluate(`({ hidden: document.getElementById('lightbox').hidden, src: document.getElementById('lightbox-img').getAttribute('src'), cap: document.getElementById('lightbox-cap').textContent, body: document.body.className })`);
-  check('lightbox: opens with first map', !lb1.hidden && /the-north\.png/.test(lb1.src) && /The North/.test(lb1.cap), JSON.stringify(lb1));
+  check('lightbox: opens with first map', !lb1.hidden && /the-north\.svg/.test(lb1.src) && /The North/.test(lb1.cap), JSON.stringify(lb1));
   await shot('cdp-lightbox.png');
   await evaluate(`document.querySelector('[data-lightbox-next]').click()`);
   await sleep(150);
   const lb2 = await evaluate(`document.getElementById('lightbox-img').getAttribute('src')`);
-  check('lightbox: next goes to second map', /the-south\.png/.test(lb2), lb2);
+  check('lightbox: next goes to second map', /the-south\.svg/.test(lb2), lb2);
   await evaluate(`document.dispatchEvent(new KeyboardEvent('keydown',{key:'ArrowLeft',bubbles:true}))`);
   await sleep(120);
-  check('lightbox: ArrowLeft returns to first', /the-north\.png/.test(await evaluate(`document.getElementById('lightbox-img').getAttribute('src')`)));
+  check('lightbox: ArrowLeft returns to first', /the-north\.svg/.test(await evaluate(`document.getElementById('lightbox-img').getAttribute('src')`)));
   await evaluate(`document.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape',bubbles:true}))`);
   await sleep(150);
   check('lightbox: Escape closes', await evaluate(`document.getElementById('lightbox').hidden && !document.body.classList.contains('lightbox-open')`));
@@ -266,7 +280,7 @@ try {
   await evaluate(`document.querySelector('.map-thumb').click()`);
   await sleep(250);
   const lb3 = await evaluate(`({ hidden: document.getElementById('lightbox').hidden, src: document.getElementById('lightbox-img').getAttribute('src'), cap: document.getElementById('lightbox-cap').textContent })`);
-  check('place article: map lightbox opens', !lb3.hidden && /the-north\.png/.test(lb3.src), JSON.stringify(lb3));
+  check('place article: map lightbox opens', !lb3.hidden && /the-north\.svg/.test(lb3.src), JSON.stringify(lb3));
   await evaluate(`document.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape',bubbles:true}))`);
   await setViewport(1440, 1400);
   await shot('cdp-article-place.png');
@@ -313,6 +327,14 @@ try {
   const mob2 = await evaluate(`({ overflow: document.documentElement.scrollWidth > 390, sw: document.documentElement.scrollWidth, iw: window.innerWidth })`);
   check('mobile: no horizontal overflow on article', !mob2.overflow, JSON.stringify(mob2));
   await shot('cdp-mobile-article.png');
+  await evaluate(`(() => { const el = document.getElementById('relationships'); el.scrollIntoView({ behavior: 'instant', block: 'start' }); window.scrollBy(0, -80); return true; })()`);
+  await sleep(150);
+  await shot('cdp-mobile-character-relationships.png');
+  await evaluate(`(() => { const el = document.getElementById('chapters'); el.scrollIntoView({ behavior: 'instant', block: 'start' }); window.scrollBy(0, -80); return true; })()`);
+  await sleep(150);
+  await shot('cdp-mobile-character-chapters.png');
+  const mobDepth = await evaluate(`({ relW: document.querySelector('.rel-grid').getBoundingClientRect().width, cardW: document.querySelector('.rel-card').getBoundingClientRect().width, bookW: document.querySelector('.appearance-book').getBoundingClientRect().width, overflow: document.documentElement.scrollWidth > 390 })`);
+  check('mobile: character depth sections fit viewport', !mobDepth.overflow && mobDepth.relW <= 390 && mobDepth.bookW <= 390, JSON.stringify(mobDepth));
   await goto('pages/book-storm-of-swords.html');
   const mob3 = await evaluate(`({ overflow: document.documentElement.scrollWidth > 390, sw: document.documentElement.scrollWidth, iw: window.innerWidth })`);
   check('mobile: no horizontal overflow on book', !mob3.overflow, JSON.stringify(mob3));
@@ -340,6 +362,10 @@ try {
   await sleep(700);
   const after = await evaluate('location.href');
   check('random: navigates to an article', after !== before && /\/pages\/[\w-]+\.html$/.test(after), after);
+
+  // offline saved-copy claim: every resource loaded from file:// (no network requests)
+  const remoteRequests = netRequests.filter(u => /^https?:/i.test(u));
+  check('offline copy: loads from file:// with zero network requests', remoteRequests.length === 0, remoteRequests.length ? remoteRequests.join(', ') : `requests=${netRequests.length}, all local`);
 
   ws.close();
   const failed = results.filter(r => !r.ok);

@@ -89,7 +89,7 @@ function characterInfobox(r, ctx) {
 
 function placeInfobox(r, ctx) {
   const p = r.item;
-  const src = `${ROOT}assets/img/maps/${p.map}.png`;
+  const src = `${ROOT}assets/img/maps/${p.map}.svg`;
   const facts = [
     fact('Type', esc(p.type)),
     fact('Region', esc(p.region)),
@@ -219,6 +219,94 @@ function chapterSection(r, ctx) {
 </section>`;
 }
 
+// ------------------------------------------------------------------ character depth
+function povSlug(pov, ctx) {
+  return POV_FIRST[pov] || ctx.nameToSlug.get(pov) || null;
+}
+
+function characterChapters(c, ctx) {
+  const groups = [];
+  for (const book of [...ctx.books].sort((a, b) => a.order - b.order)) {
+    const rows = (ctx.chapterByBook[book.slug] || []).filter(ch => povSlug(ch.pov, ctx) === c.slug);
+    if (!rows.length) continue;
+    groups.push({ book, rows, words: rows.reduce((s, ch) => s + ch.words, 0) });
+  }
+  return groups;
+}
+
+function relationshipSection(c, ctx) {
+  const rels = c.relationships || [];
+  if (!rels.length) return '';
+  const cards = rels.map(rel => {
+    const entry = rel.slug ? ctx.registry.get(rel.slug) : null;
+    const name = entry ? entry.name : (rel.name || rel.slug || '');
+    const emblem = entry
+      ? `<a class="rel-emblem" href="${ROOT}pages/${entry.slug}.html" tabindex="-1" aria-hidden="true">${ctx.emblem(entry, ROOT, 'emblem-sm')}</a>`
+      : '';
+    const nameHtml = entry
+      ? `<a class="rel-name" href="${ROOT}pages/${entry.slug}.html">${esc(name)}</a>`
+      : `<span class="rel-name">${esc(name)}</span>`;
+    return `<li class="rel-card">
+      ${emblem}
+      <div class="rel-body">
+        <p class="rel-role">${esc(rel.role || '')}</p>
+        ${nameHtml}
+        ${rel.note ? `<p class="rel-note">${ctx.inline(rel.note, ROOT, c.slug)}</p>` : ''}
+      </div>
+    </li>`;
+  }).join('');
+  return `<section class="article-section char-relations" id="relationships">
+  <h2><span class="h-mark" aria-hidden="true">◆</span>Relationships</h2>
+  <p class="char-section-intro">The people, houses and places that shaped ${esc(c.name)}’s story.</p>
+  <ul class="rel-grid">${cards}</ul>
+</section>`;
+}
+
+function timelineSection(c, ctx) {
+  const items = c.timeline || [];
+  if (!items.length) return '';
+  const rows = items.map(t => `<li class="char-timeline-item">
+    <span class="char-timeline-dot" aria-hidden="true"></span>
+    <div class="char-timeline-when">${esc(t.when || '')}</div>
+    <div class="char-timeline-body">
+      ${t.title ? `<h3>${esc(t.title)}</h3>` : ''}
+      ${t.text ? `<p>${ctx.inline(t.text, ROOT, c.slug)}</p>` : ''}
+    </div>
+  </li>`).join('');
+  return `<section class="article-section char-timeline" id="timeline">
+  <h2><span class="h-mark" aria-hidden="true">◆</span>Timeline</h2>
+  <p class="char-section-intro">Key moments in ${esc(c.name)}’s life, from the histories and the five published novels. Dates are approximate where the books leave them unstated.</p>
+  <ol class="char-timeline-list">${rows}</ol>
+</section>`;
+}
+
+function appearancesSection(c, groups) {
+  if (!groups.length) return '';
+  const totalChapters = groups.reduce((s, g) => s + g.rows.length, 0);
+  const totalWords = groups.reduce((s, g) => s + g.words, 0);
+  const cards = groups.map(g => {
+    const chips = g.rows.map(ch => {
+      const titled = ch.title && ch.title !== ch.pov && !/^(Prologue|Epilogue)$/i.test(ch.pov);
+      return `<li class="appearance-chip${titled ? ' has-title' : ''}">
+        <span class="appearance-num">${esc(ch.numLabel)}</span>${titled ? `<span class="appearance-title">${esc(ch.title)}</span>` : ''}
+        <span class="appearance-words">${fmt(ch.words)} words</span>
+      </li>`;
+    }).join('');
+    return `<article class="appearance-book">
+      <div class="appearance-book-head">
+        <h3><a href="${ROOT}pages/${g.book.slug}.html">${esc(g.book.title)}</a></h3>
+        <span>${g.rows.length} ${g.rows.length === 1 ? 'chapter' : 'chapters'} · ${fmt(g.words)} words</span>
+      </div>
+      <ol class="appearance-list">${chips}</ol>
+    </article>`;
+  }).join('');
+  return `<section class="article-section char-appearances" id="chapters">
+  <h2><span class="h-mark" aria-hidden="true">◆</span>Chapter appearances</h2>
+  <p class="char-section-intro">Chapters narrated from ${esc(c.name)}’s point of view — <strong>${totalChapters} ${totalChapters === 1 ? 'chapter' : 'chapters'}</strong> and <strong>${fmt(totalWords)} words</strong>. This counts POV chapters only; chapters where ${esc(c.name)} appears without a point of view are not included.</p>
+  <div class="appearance-books">${cards}</div>
+</section>`;
+}
+
 // ------------------------------------------------------------------ page
 export function renderArticlePage(r, ctx, contentHtml) {
   const it = r.item;
@@ -278,6 +366,12 @@ export function renderArticlePage(r, ctx, contentHtml) {
     : bookInfobox(r, ctx);
 
   const tocItems = it.sections.map((s, i) => ({ id: `s${i + 1}`, label: s.h }));
+  const charChapters = type === 'character' ? characterChapters(it, ctx) : [];
+  if (type === 'character') {
+    if ((it.relationships || []).length) tocItems.push({ id: 'relationships', label: 'Relationships' });
+    if ((it.timeline || []).length) tocItems.push({ id: 'timeline', label: 'Timeline' });
+    if (charChapters.length) tocItems.push({ id: 'chapters', label: 'Chapter appearances' });
+  }
   if (type === 'book') tocItems.push({ id: 'chapters', label: 'Chapters & POVs' });
 
   const sectionsHtml = it.sections.map((s, i) => `<section class="article-section" id="s${i + 1}">
@@ -286,6 +380,9 @@ export function renderArticlePage(r, ctx, contentHtml) {
 </section>`).join('');
 
   const chapterHtml = type === 'book' ? chapterSection(r, ctx) : '';
+  const characterDepthHtml = type === 'character'
+    ? `${relationshipSection(it, ctx)}\n${timelineSection(it, ctx)}\n${appearancesSection(it, charChapters)}`
+    : '';
 
   const layout = `<div class="article-layout" style="${style}">
   <aside class="sidebar" aria-label="Article details">
@@ -294,6 +391,7 @@ export function renderArticlePage(r, ctx, contentHtml) {
   </aside>
   <article class="prose">
     ${sectionsHtml}
+    ${characterDepthHtml}
     ${chapterHtml}
   </article>
 </div>`;

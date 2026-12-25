@@ -10,6 +10,8 @@ import {
 import { houses } from './data/houses.mjs';
 import { charactersA } from './data/characters-a.mjs';
 import { charactersB } from './data/characters-b.mjs';
+import { characterExtrasA } from './data/characters-extras-a.mjs';
+import { characterExtrasB } from './data/characters-extras-b.mjs';
 import { places } from './data/places.mjs';
 import { lore } from './data/lore.mjs';
 import { history } from './data/history.mjs';
@@ -20,7 +22,8 @@ import {
 } from './portals.mjs';
 import { renderArticlePage } from './articles.mjs';
 
-const chars = [...charactersA, ...charactersB];
+const characterExtras = { ...characterExtrasA, ...characterExtrasB };
+const chars = [...charactersA, ...charactersB].map(c => (characterExtras[c.slug] ? { ...c, ...characterExtras[c.slug] } : c));
 
 // ------------------------------------------------------------------ registry
 const TYPE_META = {
@@ -191,6 +194,8 @@ function keywords(r) {
   if (r.type === 'character') {
     parts.push(it.category, it.aliases, it.titles || '', it.books, it.born || '', it.status || '');
     if (it.house && houseBySlug.has(it.house)) parts.push(houseBySlug.get(it.house).name);
+    for (const rel of it.relationships || []) parts.push(rel.role || '', rel.name || (rel.slug && registry.get(rel.slug)?.name) || '', rel.note || '');
+    for (const t of it.timeline || []) parts.push(t.when || '', t.title || '', t.text || '');
   }
   if (r.type === 'place') parts.push(it.type, it.region, it.ruler, it.allegiance, it.founded || '', it.mapCaption || '');
   if (r.type === 'lore' || r.type === 'history') parts.push(it.kind || '', it.era || '', (it.facts || []).flat().join(' '));

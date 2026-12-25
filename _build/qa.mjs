@@ -88,6 +88,36 @@ for (const k of ['1', '2', '3', '4', '5']) {
   }
 }
 
+// schematic maps: all four SVGs present, no scanned PNGs or stale references
+for (const name of ['the-north', 'the-south', 'beyond-the-wall', 'summer-sea']) {
+  if (!fs.existsSync(path.join(SITE, 'assets', 'img', 'maps', `${name}.svg`))) warn(`missing schematic map ${name}.svg`);
+  if (fs.existsSync(path.join(SITE, 'assets', 'img', 'maps', `${name}.png`))) warn(`stale scanned map still present: ${name}.png`);
+}
+for (const fp of files) {
+  const rel = path.relative(SITE, fp).replace(/\\/g, '/');
+  const html = fs.readFileSync(fp, 'utf8');
+  if (/assets\/img\/maps\/[a-z-]+\.png/.test(html)) warn(`${rel}: references a removed PNG map`);
+  if (/Reproduced from the ebook editions|Four maps from the novels|maps taken from the novels/.test(html)) warn(`${rel}: stale map credit/copy`);
+  if (/the past every player remembers|deaths of Jon Arryn/.test(html)) warn(`${rel}: old copy error`);
+}
+
+// character depth: every POV character with a page has relationships, a timeline and chapter appearances
+const POV_CHARACTER_PAGES = [
+  'eddard-stark', 'catelyn-stark', 'sansa-stark', 'arya-stark', 'bran-stark', 'jon-snow',
+  'daenerys-targaryen', 'tyrion-lannister', 'jaime-lannister', 'cersei-lannister', 'davos-seaworth',
+  'theon-greyjoy', 'samwell-tarly', 'brienne-of-tarth', 'asha-greyjoy', 'quentyn-martell',
+  'barristan-selmy', 'arianne-martell', 'melisandre',
+];
+for (const slug of POV_CHARACTER_PAGES) {
+  const fp = path.join(SITE, 'pages', `${slug}.html`);
+  if (!fs.existsSync(fp)) { warn(`POV character page missing: ${slug}.html`); continue; }
+  const html = fs.readFileSync(fp, 'utf8');
+  if (!/class="article-section char-relations"/.test(html)) warn(`${slug}: missing relationships section`);
+  if (!/class="article-section char-timeline"/.test(html)) warn(`${slug}: missing timeline section`);
+  if (!/class="article-section char-appearances"/.test(html)) warn(`${slug}: missing chapter appearances section`);
+  if (!/class="rel-card"/.test(html) || !/class="char-timeline-item"/.test(html) || !/class="appearance-chip/.test(html)) warn(`${slug}: character depth section is empty`);
+}
+
 // CSS checks
 const css = fs.readFileSync(path.join(SITE, 'assets/css/style.css'), 'utf8');
 const open = (css.match(/\{/g) || []).length, close = (css.match(/\}/g) || []).length;

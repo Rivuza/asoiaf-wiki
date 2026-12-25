@@ -21,7 +21,7 @@ async function head(url) {
 // 1. HTTP checks for entry points and key assets
 for (const rel of ['', 'houses.html', 'characters.html', 'places.html', 'books.html', 'history.html', 'lore.html', 'pages/eddard-stark.html', 'pages/book-storm-of-swords.html', 'pages/winterfell.html',
   'assets/css/style.css', 'assets/css/fonts.css', 'assets/js/app.js', 'assets/js/search-index.js', '.nojekyll',
-  'assets/img/hero.svg', 'assets/img/favicon.svg', 'assets/img/crests/house-stark.svg', 'assets/img/maps/the-north.png', 'assets/img/maps/summer-sea.png',
+  'assets/img/hero.svg', 'assets/img/favicon.svg', 'assets/img/crests/house-stark.svg', 'assets/img/maps/the-north.svg', 'assets/img/maps/summer-sea.svg',
   'assets/fonts/cinzel-700.woff2', 'assets/fonts/lora-400.woff2', 'assets/fonts/inter-400.woff2']) {
   const r = await head(BASE + rel);
   check(`live: ${rel || 'index.html'}`, r.status === 200, `${r.status} ${r.len}B ${r.type}`);
@@ -82,6 +82,8 @@ try {
   await evaluate('document.fonts.ready.then(() => true)').catch(() => {});
   const artImgs = await evaluate(`[...document.images].filter(i => i.getAttribute('src') && (!i.complete || i.naturalWidth === 0)).map(i => i.getAttribute('src'))`);
   check('live chrome: article images load', artImgs.length === 0, artImgs.join(', '));
+  const liveDepth = await evaluate(`({ rels: document.querySelectorAll('.rel-card').length, timeline: document.querySelectorAll('.char-timeline-item').length, chips: document.querySelectorAll('.appearance-chip').length, heading: document.querySelector('.char-appearances h2')?.textContent.trim() })`);
+  check('live chrome: Daenerys character depth (relationships, timeline, POV chapters)', liveDepth.rels === 7 && liveDepth.timeline === 4 && liveDepth.chips === 31 && /Chapter appearances/.test(liveDepth.heading || ''), JSON.stringify(liveDepth));
   check('live chrome: no errors on article', errorsSince(0).length === 0, errorsSince(0).join(' | '));
 
   // direct load of book page + lightbox on places

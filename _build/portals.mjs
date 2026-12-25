@@ -122,8 +122,8 @@ export function renderHome(ctx) {
 <section class="section notes-section">
   <div class="wrap field-notes">
     <div class="field-note"><span class="field-note-icon">${iconSvg('shield')}</span><div><h3>Hand-written &amp; concise</h3><p>106 articles covering the published novels — each a short, readable guide rather than a dump of chapter text.</p></div></div>
-    <div class="field-note"><span class="field-note-icon">${iconSvg('tower')}</span><div><h3>Four maps from the novels</h3><p>Pore over the North, the South, the lands beyond the Wall and the Summer Sea in a built-in viewer.</p></div></div>
-    <div class="field-note"><span class="field-note-icon">${iconSvg('scroll')}</span><div><h3>Yours offline</h3><p>No network needed. Search with <kbd class="kbd">Ctrl K</kbd>, filter characters, or switch to a light theme.</p></div></div>
+    <div class="field-note"><span class="field-note-icon">${iconSvg('tower')}</span><div><h3>Four original maps</h3><p>Pore over schematic maps of the North, the South, the lands beyond the Wall and the Summer Sea, drawn for this wiki.</p></div></div>
+    <div class="field-note"><span class="field-note-icon">${iconSvg('scroll')}</span><div><h3>Offline from a saved copy</h3><p>No accounts, no tracking and no network needed once you save the site: open it from disk, search with <kbd class="kbd">Ctrl K</kbd>, and switch to a light theme.</p></div></div>
   </div>
 </section>`;
 
@@ -261,7 +261,7 @@ export function renderCharactersPortal(ctx) {
 
 // ------------------------------------------------------------------ PLACES
 function placeCard(ctx, p) {
-  const mapSrc = `assets/img/maps/${p.map}.png`;
+  const mapSrc = `assets/img/maps/${p.map}.svg`;
   const mapCaption = p.mapCaption || '';
   return `<article class="place-card" style="--tint:${hexA('#6f9fc4', 0.12)}">
   <div class="place-top">
@@ -282,14 +282,14 @@ function placeCard(ctx, p) {
 export function renderPlacesPortal(ctx) {
   const head = pageHead({
     kicker: 'Castles, cities & far shores', title: 'Places of the Seven Kingdoms', icon: 'tower', accent: '#6f9fc4',
-    lead: 'From the thousand-year-old halls of Winterfell to the Great Pyramid of Meereen, these are the fortresses, cities and wild places that shape the story — with four maps taken from the novels. Click any map to enlarge it.',
-    chips: [`${ctx.places.length} places`, `${mapGallery.length} maps from the novels`, 'Westeros & Essos'],
+    lead: 'From the thousand-year-old halls of Winterfell to the Great Pyramid of Meereen, these are the fortresses, cities and wild places that shape the story — with four original schematic maps drawn for this wiki. Click any map to enlarge it.',
+    chips: [`${ctx.places.length} places`, `${mapGallery.length} original maps`, 'Westeros & Essos'],
   });
   const gallery = mapGallery.map(m => {
     const src = `assets/img/maps/${m.file}`;
     return `<figure class="map-card">
       <button class="map-open" type="button" data-lightbox-src="${src}" data-lightbox-title="${esc(m.title)}" data-lightbox-caption="${esc(m.caption)}" data-lightbox-group="gallery" aria-label="Enlarge map: ${esc(m.title)}">
-        <img src="${src}" alt="${esc(m.alt)}" width="512" height="840" loading="lazy">
+        <img src="${src}" alt="${esc(m.alt)}" width="512" height="700" loading="lazy">
         <span class="map-open-badge">${ui.zoom} Enlarge</span>
       </button>
       <figcaption><span class="map-title">${esc(m.title)}</span><span class="map-caption">${esc(m.caption)}</span></figcaption>
@@ -299,7 +299,7 @@ export function renderPlacesPortal(ctx) {
   const content = `${head}
 <section class="section maps-section" id="maps">
   <div class="wrap">
-    ${sectionHead('The known world', 'Four maps from the novels', 'Open any map for a larger view; once open, use the arrows or your keyboard to move through the gallery.')}
+    ${sectionHead('The known world', 'Four original schematic maps', 'Drawn for this wiki from the novels’ geography — not scans of the published maps. Open any map for a larger view; once open, use the arrows or your keyboard to move through the gallery.')}
     <div class="map-gallery">${gallery}</div>
   </div>
 </section>
@@ -311,7 +311,7 @@ export function renderPlacesPortal(ctx) {
 </section>`;
 
   return basePage({
-    root: '', title: 'Places of the Seven Kingdoms', desc: 'Castles, cities and regions of A Song of Ice and Fire, with four maps from the novels: the North, the South, beyond the Wall and the Summer Sea.', bodyClass: 'page-places', active: 'places', content,
+    root: '', title: 'Places of the Seven Kingdoms', desc: 'Castles, cities and regions of A Song of Ice and Fire, with four original schematic maps of the North, the South, beyond the Wall and the Summer Sea.', bodyClass: 'page-places', active: 'places', content,
   });
 }
 
