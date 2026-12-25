@@ -107,6 +107,8 @@ try {
   check('search index global loaded', idxCount === 113, 'entries=' + idxCount);
   const hStats = await evaluate(`(() => { const s=[...document.querySelectorAll('.hero-stat')].map(e=>e.getBoundingClientRect()); const top=s[0].top; return { sameRow: s.every(r=>Math.abs(r.top-top)<2), n:s.length, right: Math.max(...s.map(r=>r.right)) }; })()`);
   check('home: 5 hero stats on one row', hStats.sameRow, JSON.stringify(hStats));
+  const spoilerUI = await evaluate(`({ els: document.querySelectorAll('.spoiler-bar, .hero-spoiler, .footer-spoiler').length, text: /Spoiler notice|Spoiler note|Spoilers ahead/.test(document.body.innerText) })`);
+  check('home: no spoiler alerts', spoilerUI.els === 0 && !spoilerUI.text, JSON.stringify(spoilerUI));
   check('home: no runtime errors', errorsSince(0).length === 0, errorsSince(0).join(' | '));
   await shot('cdp-home.png');
 
@@ -277,8 +279,8 @@ try {
   await sleep(250);
   await shot('cdp-article-book.png');
   await goto('pages/book-dance-with-dragons.html');
-  const bd2 = await evaluate(`(() => { const d=document.querySelector('.chapter-details'); const r={ rows: d.querySelectorAll('tbody tr').length, povRows: document.querySelectorAll('.pov-row').length, firstPov: document.querySelector('.pov-name')?.textContent.trim(), firstLink: document.querySelector('.pov-name a')?.getAttribute('href'), hasNote: !!document.querySelector('.chapter-note'), hasEpilogue: [...d.querySelectorAll('tbody tr')].some(tr => tr.textContent.includes('Epilogue')), titles: d.querySelectorAll('.ct-pov').length }; d.querySelector('summary').click(); r.openAfter = d.open; return r; })()`);
-  check('ADWD: chapter table with 73 rows, 18 POV bars & titled chapters', bd2.rows === 73 && bd2.povRows === 18 && bd2.openAfter && !bd2.hasNote && bd2.hasEpilogue && bd2.titles > 20, JSON.stringify(bd2));
+  const bd2 = await evaluate(`(() => { const d=document.querySelector('.chapter-details'); const r={ rows: d.querySelectorAll('tbody tr').length, povRows: document.querySelectorAll('.pov-row').length, firstPov: document.querySelector('.pov-name')?.textContent.trim(), firstLink: document.querySelector('.pov-name a')?.getAttribute('href'), hasNote: !!document.querySelector('.chapter-note'), spoilerBar: !!document.querySelector('.spoiler-bar'), hasEpilogue: [...d.querySelectorAll('tbody tr')].some(tr => tr.textContent.includes('Epilogue')), titles: d.querySelectorAll('.ct-pov').length }; d.querySelector('summary').click(); r.openAfter = d.open; return r; })()`);
+  check('ADWD: chapter table with 73 rows, 18 POV bars & titled chapters', bd2.rows === 73 && bd2.povRows === 18 && bd2.openAfter && !bd2.hasNote && !bd2.spoilerBar && bd2.hasEpilogue && bd2.titles > 20, JSON.stringify(bd2));
 
   // -------------------------------------------------- 8. other article types + portals screenshots + errors
   await setViewport(1440, 1400);

@@ -248,7 +248,6 @@ export function siteFooter(root) {
     <div class="footer-about">
       <a class="footer-brand" href="${root}index.html"><img src="${root}assets/img/favicon.svg" alt="" width="34" height="34"><span>A Song of Ice and Fire Wiki</span></a>
       <p>${esc(site.footerNote)}</p>
-      <p class="footer-spoiler">${esc(site.spoiler)}</p>
     </div>
     <div class="footer-col"><h4>Portals</h4><ul>${portalLinks}</ul></div>
     <div class="footer-col footer-credits"><h4>Credits</h4><ul>${creditItems}</ul></div>
@@ -303,7 +302,6 @@ export function basePage({ root = '', title, desc, bodyClass = '', active = '', 
 </head>
 <body class="${esc(bodyClass)}">
 <a class="skip-link" href="#main">Skip to content</a>
-<div class="spoiler-bar" role="note"><span class="spoiler-tag">Spoiler notice</span><span class="spoiler-text">Covers all five published novels through <em>A Dance with Dragons</em> — read on at your own risk.</span></div>
 ${siteHeader(root, active)}
 <main id="main">
 ${content}

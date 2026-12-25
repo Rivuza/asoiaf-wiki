@@ -88,7 +88,6 @@ export function renderHome(ctx) {
     <div class="hero-stats" role="list" aria-label="Wiki at a glance">
       ${home.stats.map(s => `<div class="hero-stat" role="listitem"><span class="hero-stat-n">${esc(s.n)}</span><span class="hero-stat-l">${esc(s.l)}</span></div>`).join('')}
     </div>
-    <p class="hero-spoiler">${iconSvg('shield')}<span><strong>Spoiler note:</strong> ${esc(home.spoilerNote)}</span></p>
   </div>
 </section>
 

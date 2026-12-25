@@ -5,7 +5,6 @@ export const site = {
   shortName: 'ASOIAF Wiki',
   tagline: 'The Wiki of Westeros & Essos',
   description: 'An unofficial, offline fan wiki for A Song of Ice and Fire: houses, characters, places, histories, lore and the five published novels, with maps and search.',
-  spoiler: 'Spoilers ahead — this wiki covers all five published novels through A Dance with Dragons.',
   footerNote: 'An unofficial, non-commercial fan wiki. A Song of Ice and Fire and its characters and places are © George R. R. Martin. Not affiliated with the author, his publishers or HBO.',
 };
 
@@ -48,7 +47,6 @@ export const home = {
   title: 'A Song of Ice and Fire',
   subtitle: 'The Wiki of Westeros & Essos',
   lead: 'Winter is coming — and the game of thrones has already begun. Explore the houses, heroes, histories and hidden magic of George R. R. Martin’s world, from the Wall to the Smoking Sea.',
-  spoilerNote: 'Covers all five published novels through A Dance with Dragons.',
   stats: [
     { n: '106', l: 'articles' },
     { n: '18', l: 'houses' },

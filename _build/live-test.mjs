@@ -61,6 +61,7 @@ try {
 
   await goto('');
   check('live chrome: home title', (await evaluate('document.title')).includes('A Song of Ice and Fire'), await evaluate('document.title'));
+  check('live chrome: no spoiler alerts', await evaluate(`!document.querySelector('.spoiler-bar, .hero-spoiler, .footer-spoiler') && !/Spoiler notice|Spoiler note|Spoilers ahead/.test(document.body.innerText)`));
   const fonts = await evaluate(`({ cinzel: document.fonts.check('16px Cinzel'), lora: document.fonts.check('16px Lora'), inter: document.fonts.check('16px Inter'), loaded: [...document.fonts].filter(f => f.status === 'loaded').length, total: document.fonts.size })`);
   check('live chrome: local fonts load', fonts.cinzel && fonts.lora && fonts.inter && fonts.loaded >= 4, JSON.stringify(fonts));
   const idxLen = await evaluate('(window.WIKI_INDEX || []).length');
